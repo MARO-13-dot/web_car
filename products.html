@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض عربياتك - المنتجات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">معرض عربياتك</a>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="products.html">العربيات</a></li>
+            <li><a href="about.html">عن المعرض</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 class="page-header">العربيات المتاحة عندنا</h2>
+        <div class="products-grid" id="products-container">
+            <!-- سيتم إضافة العربيات هنا بواسطة جافاسكريبت -->
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 معرض عربياتك. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- Modal لإدخال بيانات الحجز -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>احجز عربيتك دلوقتي</h3>
+            <p id="modal-car-name"></p>
+            <form id="modal-booking-form">
+                <div class="form-group">
+                    <label for="modal-name">الاسم بالكامل:</label>
+                    <input type="text" id="modal-name" placeholder="اكتب اسمك هنا..." required>
+                </div>
+                <div class="form-group">
+                    <label for="modal-email">البريد الإلكتروني:</label>
+                    <input type="email" id="modal-email" placeholder="example@mail.com" required>
+                </div>
+                <button type="submit" class="btn">تأكيد الحجز</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

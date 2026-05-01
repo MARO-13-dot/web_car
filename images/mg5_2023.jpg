@@ -1,0 +1,3739 @@
+<!doctype html>
+<html class="js" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+
+    <link rel="canonical" href="https://mgmotor.com.au/404">
+    
+    
+
+
+
+
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-KQGFDMZ');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://use.typekit.net/kuf2gdp.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    >
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" async></script><link rel="icon" type="image/png" href="//mgmotor.com.au/cdn/shop/files/Vector_Smart_Object_1.png?crop=center&height=32&v=1732005044&width=32"><link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin><title>
+      404 Not Found
+ &ndash; MG Australia</title>
+
+    
+
+    
+
+<meta property="og:site_name" content="MG Australia">
+<meta property="og:url" content="https://mgmotor.com.au/404">
+<meta property="og:title" content="404 Not Found">
+<meta property="og:type" content="website">
+<meta property="og:description" content="MG Australia">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="404 Not Found">
+<meta name="twitter:description" content="MG Australia">
+
+
+    <script src="//mgmotor.com.au/cdn/shop/t/13/assets/constants.js?v=132983761750457495441740470109" defer="defer"></script>
+    <script src="//mgmotor.com.au/cdn/shop/t/13/assets/pubsub.js?v=158357773527763999511740470109" defer="defer"></script>
+    <script src="//mgmotor.com.au/cdn/shop/t/13/assets/global.js?v=88558128918567037191740470109" defer="defer"></script><script src="//mgmotor.com.au/cdn/shop/t/13/assets/animations.js?v=88693664871331136111740470109" defer="defer"></script><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/58004766795/digital_wallets/dialog">
+<script async="async" src="/checkouts/internal/preloads.js?locale=en-AU"></script>
+<script id="shopify-features" type="application/json">{"accessToken":"1a51e7fe669358e5e859d786fa3bd408","betas":["rich-media-storefront-analytics"],"domain":"mgmotor.com.au","predictiveSearch":true,"shopId":58004766795,"locale":"en"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "mgmotorau.myshopify.com";
+Shopify.locale = "en";
+Shopify.currency = {"active":"AUD","rate":"1.0"};
+Shopify.country = "AU";
+Shopify.theme = {"name":"MGmotor-AU-Orignal V2 [25\/02\/25]","id":130061303883,"schema_name":"Dawn","schema_version":"15.0.0","theme_store_id":null,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "mgmotor.com.au/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "https://cdn.shopify.com/shopifycloud/shop-js";</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"404"}</script>
+<script defer="defer" async type="module" src="//mgmotor.com.au/cdn/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js"></script>
+<script type="module">
+  await import("//mgmotor.com.au/cdn/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"shop-toast-manager":["modules/v2/loader.shop-toast-manager.en.esm.js"],"shop-button":["modules/v2/loader.shop-button.en.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.en.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.en.esm.js"],"avatar":["modules/v2/loader.avatar.en.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.en.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.en.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.en.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.en.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.en.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.en.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.en.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.en.esm.js"],"pay-button":["modules/v2/loader.pay-button.en.esm.js"],"init-shop-for-new-customer-accounts":["modules/v2/loader.init-shop-for-new-customer-accounts.en.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.en.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.en.esm.js"],"shop-login":["modules/v2/loader.shop-login.en.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.en.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.en.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.en.esm.js"]};
+</script>
+<script id="__st">var __st={"a":58004766795,"offset":36000,"reqid":"a028d49b-911e-4a49-ae0f-f4e3986280d9-1777498872","pageurl":"mgmotor.com.au\/404","u":"9e21f18c72e4"};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='https://cdn.shopify.com/shopifycloud/storefront-forms-hcaptcha/ce_storefront_forms_captcha_hcaptcha.v1.5.2.iife.js',D={infoText:'Protected by hCaptcha',privacyText:'Privacy',termsText:'Terms'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
+<script integrity="sha256-JjoPp5ZfB1sSAs5SQaol1x1GgvveM+BgmRzyDexInEQ=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//mgmotor.com.au/cdn/shopifycloud/storefront/assets/storefront/load_feature-1bd60354.js" crossorigin="anonymous"></script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="https://mgmotor.com.au/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsHideBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.add("hidden"),t.setAttribute("aria-hidden","true"),n.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.remove("hidden"),t.removeAttribute("aria-hidden"),n.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<script id="sections-script" data-sections="header" defer="defer" src="//mgmotor.com.au/cdn/shop/t/13/compiled_assets/scripts.js?v=184325197989695213571740470109"></script>
+<script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+
+    <style data-shopify>
+            @font-face {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//mgmotor.com.au/cdn/fonts/roboto/roboto_n4.2019d890f07b1852f56ce63ba45b2db45d852cba.woff2") format("woff2"),
+       url("//mgmotor.com.au/cdn/fonts/roboto/roboto_n4.238690e0007583582327135619c5f7971652fa9d.woff") format("woff");
+}
+
+            @font-face {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//mgmotor.com.au/cdn/fonts/roboto/roboto_n7.f38007a10afbbde8976c4056bfe890710d51dec2.woff2") format("woff2"),
+       url("//mgmotor.com.au/cdn/fonts/roboto/roboto_n7.94bfdd3e80c7be00e128703d245c207769d763f9.woff") format("woff");
+}
+
+            @font-face {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//mgmotor.com.au/cdn/fonts/roboto/roboto_i4.57ce898ccda22ee84f49e6b57ae302250655e2d4.woff2") format("woff2"),
+       url("//mgmotor.com.au/cdn/fonts/roboto/roboto_i4.b21f3bd061cbcb83b824ae8c7671a82587b264bf.woff") format("woff");
+}
+
+            @font-face {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("//mgmotor.com.au/cdn/fonts/roboto/roboto_i7.7ccaf9410746f2c53340607c42c43f90a9005937.woff2") format("woff2"),
+       url("//mgmotor.com.au/cdn/fonts/roboto/roboto_i7.49ec21cdd7148292bffea74c62c0df6e93551516.woff") format("woff");
+}
+
+            @font-face {
+  font-family: "Roboto Mono";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//mgmotor.com.au/cdn/fonts/roboto_mono/robotomono_n5.29a963c13062654edff960e0fc0769528bdca7e5.woff2") format("woff2"),
+       url("//mgmotor.com.au/cdn/fonts/roboto_mono/robotomono_n5.ba11b9a58fc32158ddb2acccd36cc62c012f4109.woff") format("woff");
+}
+
+
+            
+              :root,
+              .color-scheme-1 {
+                --color-background: 255,255,255;
+              
+                --gradient-background: #ffffff;
+              
+
+              
+
+              --color-foreground: 0,0,0;
+              --color-background-contrast: 191,191,191;
+              --color-shadow: 18,18,18;
+              --color-button: 18,18,18;
+              --color-button-text: 255,255,255;
+              --color-secondary-button: 255,255,255;
+              --color-secondary-button-text: 18,18,18;
+              --color-link: 18,18,18;
+              --color-badge-foreground: 0,0,0;
+              --color-badge-background: 255,255,255;
+              --color-badge-border: 0,0,0;
+              --payment-terms-background-color: rgb(255 255 255);
+            }
+            
+              
+              .color-scheme-2 {
+                --color-background: 243,243,243;
+              
+                --gradient-background: #f3f3f3;
+              
+
+              
+
+              --color-foreground: 18,18,18;
+              --color-background-contrast: 179,179,179;
+              --color-shadow: 18,18,18;
+              --color-button: 18,18,18;
+              --color-button-text: 243,243,243;
+              --color-secondary-button: 243,243,243;
+              --color-secondary-button-text: 18,18,18;
+              --color-link: 18,18,18;
+              --color-badge-foreground: 18,18,18;
+              --color-badge-background: 243,243,243;
+              --color-badge-border: 18,18,18;
+              --payment-terms-background-color: rgb(243 243 243);
+            }
+            
+              
+              .color-scheme-3 {
+                --color-background: 36,40,51;
+              
+                --gradient-background: #242833;
+              
+
+              
+
+              --color-foreground: 255,255,255;
+              --color-background-contrast: 47,52,66;
+              --color-shadow: 18,18,18;
+              --color-button: 255,255,255;
+              --color-button-text: 0,0,0;
+              --color-secondary-button: 36,40,51;
+              --color-secondary-button-text: 255,255,255;
+              --color-link: 255,255,255;
+              --color-badge-foreground: 255,255,255;
+              --color-badge-background: 36,40,51;
+              --color-badge-border: 255,255,255;
+              --payment-terms-background-color: rgb(36 40 51);
+            }
+            
+              
+              .color-scheme-4 {
+                --color-background: 0,0,0;
+              
+                --gradient-background: #000000;
+              
+
+              
+
+              --color-foreground: 255,255,255;
+              --color-background-contrast: 128,128,128;
+              --color-shadow: 18,18,18;
+              --color-button: 255,255,255;
+              --color-button-text: 18,18,18;
+              --color-secondary-button: 0,0,0;
+              --color-secondary-button-text: 255,255,255;
+              --color-link: 255,255,255;
+              --color-badge-foreground: 255,255,255;
+              --color-badge-background: 0,0,0;
+              --color-badge-border: 255,255,255;
+              --payment-terms-background-color: rgb(0 0 0);
+            }
+            
+              
+              .color-scheme-5 {
+                --color-background: 51,79,180;
+              
+                --gradient-background: #334fb4;
+              
+
+              
+
+              --color-foreground: 255,255,255;
+              --color-background-contrast: 23,35,81;
+              --color-shadow: 18,18,18;
+              --color-button: 255,255,255;
+              --color-button-text: 51,79,180;
+              --color-secondary-button: 51,79,180;
+              --color-secondary-button-text: 255,255,255;
+              --color-link: 255,255,255;
+              --color-badge-foreground: 255,255,255;
+              --color-badge-background: 51,79,180;
+              --color-badge-border: 255,255,255;
+              --payment-terms-background-color: rgb(51 79 180);
+            }
+            
+
+            body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5 {
+              color: rgba(var(--color-foreground), 0.75);
+              background-color: rgb(var(--color-background));
+            }
+
+            :root {
+              --font-body-family: Roboto, sans-serif;
+              --font-body-style: normal;
+              --font-body-weight: 400;
+              --font-body-weight-bold: 700;
+
+              --font-heading-family: "Roboto Mono", monospace;
+              --font-heading-style: normal;
+              --font-heading-weight: 500;
+
+              --font-body-scale: 1.0;
+              --font-heading-scale: 1.0;
+
+              --media-padding: px;
+              --media-border-opacity: 0.05;
+              --media-border-width: 1px;
+              --media-radius: 24px;
+              --media-shadow-opacity: 0.0;
+              --media-shadow-horizontal-offset: 0px;
+              --media-shadow-vertical-offset: 4px;
+              --media-shadow-blur-radius: 5px;
+              --media-shadow-visible: 0;
+
+              --page-width: 160rem;
+              --page-width-margin: 0rem;
+
+              --product-card-image-padding: 0.0rem;
+              --product-card-corner-radius: 1.2rem;
+              --product-card-text-alignment: left;
+              --product-card-border-width: 0.0rem;
+              --product-card-border-opacity: 0.1;
+              --product-card-shadow-opacity: 0.0;
+              --product-card-shadow-visible: 0;
+              --product-card-shadow-horizontal-offset: 0.0rem;
+              --product-card-shadow-vertical-offset: 0.4rem;
+              --product-card-shadow-blur-radius: 0.5rem;
+
+              --collection-card-image-padding: 0.0rem;
+              --collection-card-corner-radius: 1.2rem;
+              --collection-card-text-alignment: left;
+              --collection-card-border-width: 0.0rem;
+              --collection-card-border-opacity: 0.1;
+              --collection-card-shadow-opacity: 0.0;
+              --collection-card-shadow-visible: 0;
+              --collection-card-shadow-horizontal-offset: 0.0rem;
+              --collection-card-shadow-vertical-offset: 0.4rem;
+              --collection-card-shadow-blur-radius: 0.5rem;
+
+              --blog-card-image-padding: 0.0rem;
+              --blog-card-corner-radius: 0.0rem;
+              --blog-card-text-alignment: left;
+              --blog-card-border-width: 0.0rem;
+              --blog-card-border-opacity: 0.1;
+              --blog-card-shadow-opacity: 0.0;
+              --blog-card-shadow-visible: 0;
+              --blog-card-shadow-horizontal-offset: 0.0rem;
+              --blog-card-shadow-vertical-offset: 0.4rem;
+              --blog-card-shadow-blur-radius: 0.5rem;
+
+              --badge-corner-radius: 4.0rem;
+
+              --popup-border-width: 1px;
+              --popup-border-opacity: 0.1;
+              --popup-corner-radius: 0px;
+              --popup-shadow-opacity: 0.05;
+              --popup-shadow-horizontal-offset: 0px;
+              --popup-shadow-vertical-offset: 4px;
+              --popup-shadow-blur-radius: 5px;
+
+              --drawer-border-width: 1px;
+              --drawer-border-opacity: 0.1;
+              --drawer-shadow-opacity: 0.0;
+              --drawer-shadow-horizontal-offset: 0px;
+              --drawer-shadow-vertical-offset: 4px;
+              --drawer-shadow-blur-radius: 5px;
+
+              --spacing-sections-desktop: 0px;
+              --spacing-sections-mobile: 0px;
+
+              --grid-desktop-vertical-spacing: 8px;
+              --grid-desktop-horizontal-spacing: 8px;
+              --grid-mobile-vertical-spacing: 4px;
+              --grid-mobile-horizontal-spacing: 4px;
+
+              --text-boxes-border-opacity: 0.1;
+              --text-boxes-border-width: 0px;
+              --text-boxes-radius: 0px;
+              --text-boxes-shadow-opacity: 0.0;
+              --text-boxes-shadow-visible: 0;
+              --text-boxes-shadow-horizontal-offset: 0px;
+              --text-boxes-shadow-vertical-offset: 4px;
+              --text-boxes-shadow-blur-radius: 5px;
+
+              --buttons-radius: 40px;
+              --buttons-radius-outset: 41px;
+              --buttons-border-width: 1px;
+              --buttons-border-opacity: 1.0;
+              --buttons-shadow-opacity: 0.0;
+              --buttons-shadow-visible: 0;
+              --buttons-shadow-horizontal-offset: 0px;
+              --buttons-shadow-vertical-offset: 4px;
+              --buttons-shadow-blur-radius: 5px;
+              --buttons-border-offset: 0.3px;
+
+              --inputs-radius: 0px;
+              --inputs-border-width: 1px;
+              --inputs-border-opacity: 0.55;
+              --inputs-shadow-opacity: 0.0;
+              --inputs-shadow-horizontal-offset: 0px;
+              --inputs-margin-offset: 0px;
+              --inputs-shadow-vertical-offset: -12px;
+              --inputs-shadow-blur-radius: 5px;
+              --inputs-radius-outset: 0px;
+
+              --variant-pills-radius: 40px;
+              --variant-pills-border-width: 1px;
+              --variant-pills-border-opacity: 0.55;
+              --variant-pills-shadow-opacity: 0.0;
+              --variant-pills-shadow-horizontal-offset: 0px;
+              --variant-pills-shadow-vertical-offset: 4px;
+              --variant-pills-shadow-blur-radius: 5px;
+            }
+
+            *,
+            *::before,
+            *::after {
+              box-sizing: inherit;
+            }
+
+            html {
+              box-sizing: border-box;
+              font-size: calc(var(--font-body-scale) * 62.5%);
+              height: 100%;
+            }
+
+            body {
+              display: grid;
+              grid-template-rows: auto auto 1fr auto;
+              grid-template-columns: 100%;
+              min-height: 100%;
+              margin: 0;
+              font-size: 1.5rem;
+              letter-spacing: 0.06rem;
+              line-height: calc(1 + 0.8 / var(--font-body-scale));
+              font-family: var(--font-body-family);
+              font-style: var(--font-body-style);
+              font-weight: var(--font-body-weight);
+            }
+
+            @media screen and (min-width: 750px) {
+              body {
+                font-size: 1.6rem;
+              }
+               .header{
+        padding:10px 3rem 10px 3rem!important;
+      }
+            }
+    </style>
+
+    <link href="//mgmotor.com.au/cdn/shop/t/13/assets/base.css?v=159405543561076322261775646912" rel="stylesheet" type="text/css" media="all" />
+
+      <link rel="preload" as="font" href="//mgmotor.com.au/cdn/fonts/roboto/roboto_n4.2019d890f07b1852f56ce63ba45b2db45d852cba.woff2" type="font/woff2" crossorigin>
+      
+
+      <link rel="preload" as="font" href="//mgmotor.com.au/cdn/fonts/roboto_mono/robotomono_n5.29a963c13062654edff960e0fc0769528bdca7e5.woff2" type="font/woff2" crossorigin>
+      
+<link href="//mgmotor.com.au/cdn/shop/t/13/assets/component-localization-form.css?v=120620094879297847921740470109" rel="stylesheet" type="text/css" media="all" />
+      <script src="//mgmotor.com.au/cdn/shop/t/13/assets/localization-form.js?v=144176611646395275351740470109" defer="defer"></script><link
+        rel="stylesheet"
+        href="//mgmotor.com.au/cdn/shop/t/13/assets/component-predictive-search.css?v=118923337488134913561740470109"
+        media="print"
+        onload="this.media='all'"
+      ><script>
+      if (Shopify.designMode) {
+        document.documentElement.classList.add('shopify-design-mode');
+      }
+    </script>
+
+
+   <link rel="preconnect" href="https://demoaspire.com" crossorigin>
+<link rel="preconnect" href="https://zohoapi.mgmotor.com.au" crossorigin>
+<link rel="dns-prefetch" href="https://demoaspire.com">
+<link rel="dns-prefetch" href="https://zohoapi.mgmotor.com.au">
+
+  <!-- BEGIN app block: shopify://apps/sc-easy-redirects/blocks/app/be3f8dbd-5d43-46b4-ba43-2d65046054c2 -->
+   <!-- only for 404 page tracker -->
+    <style>
+        .er-banner-info{
+            color: #FFF;
+            padding: 2px 5px;
+            font-size: 15px;
+            background-color: #366957;
+        }
+    </style>
+    <script src="https://cdn.shopify.com/extensions/019dd8df-bb85-7856-8405-65c0422590f4/sc-easy-redirects-10/assets/esc-app.js" defer async></script>
+
+
+
+
+<!-- END app block --><!-- BEGIN app block: shopify://apps/trident-ab-testing/blocks/app_embed/609f6155-7978-4752-94b2-7c68b314a47b --><script>
+  var _0xafc6=["modeBase","enable","disable","build","interface_","linkHandlers","navigate","bind","handleNavigation","set","click","get","addEventListener","toggle","removeEventListener","a","querySelectorAll","href","forEach","handle","log","preventDefault","pathname","UrlPathChanged","Page","send","mouseoverListener","handleMouseover","mouseoutListener","handleMouseout","sheet","style","createElement","innerHTML",".content-editable { border: 1px solid rgb(18, 148, 144); cursor: pointer; }","appendChild","body","mouseover","mouseout","removeChild","parentNode",".content-editable","content-editable","remove","classList","call","add","srcElement","length","class","removeAttribute","domSelector","domStyle","onClick","stopPropagation","read","ElementSelected","find","editMode","interactMode","clear","Interact","Edit","behaviorList","messageMapping","subscribeToMessages","elementLiveStyle","contentTestLiveStyle","modeManager","apply","mode","selectedMode","EditorOpened","Editor","ModeChanged","ElementChanged","liveEnv","editionEnv","isEdition","Content Test Edition Mode","Content Test Live Mode","isPageInsideIframe","isInTridentABEditor","","API_HOST","/content-test/","startsWith","location","parent","getComputedStyle","tagName","fontFamily","color","fontWeight","fontSize","marginTop","marginBottom","marginLeft","marginRight","backgroundColor","display","src","width","height","fontColor","substring","text","<p>","0","map","#","match","editableStyle","removeFrom","outerHTML","filter","composedPath","from","id","slice"," ","join","reverse","nodeName","#document","name","content_test_editor_iframe","isUnique","path","querySelector","index","item","localName","value",".","select","apply style to element","write","urlPath","changes","key","getItem","parse","expired","save","stringify","setItem","content_test_","_id","savedAt","getSeconds","secondsToExpire","setSeconds","repository","create","random","b","api","clientVersionRepository","addView","update","unload","callAPI","trackTimeOnPage","submit","keydown","target","INPUT","TEXTAREA","true","trackBounceRate","mgmotorau.myshopify.com","2.0 Content Test App starting...","RESTRICT_STORES","includes","ALLOWED_STORES","Domain "," not allowed for Content Test","start","liveStyle","clientVersionManager","viewMetric","timeOnPageMetric","bounceRateMetric","findContentTest","status","running","No Content Test running","getClientVersion","Content Test Client Version: ","version","track","shouldShowContentTestVersion","applyContentTestStyle","collect","/api/content_test/from/","content_test","GET","open","responseText","Error on Add View:","error","catch","Success on Add View:","then","json","/api/content_test/","/add_view","POST","application/json","Error on track_time_on_page:","Success on track_time_on_page:","/track_time_on_page","/track_bounce_rate","source","data","ContentEdition","messageType","otherWindow","myWindow","myRole","INTERCEPT","*","postMessage","message","interact","edit","role","content-edition","page","editor","element-selected","element-selector-changed","url-changed","editor-opened","mode-changed","element-changed","initialStyle","selector","newStyle","findIndex","https://app.tridentab.com","96818a-2.myshopify.com","tridentab-prod.myshopify.com"];class InteractMode{constructor(){this[_0xafc6[0]]=  new ModeBase([ new LinkNavigation()])}enable(){this[_0xafc6[0]][_0xafc6[1]]()}disable(){this[_0xafc6[0]][_0xafc6[2]]()}};class LinkNavigation{constructor(interface_= Interface[_0xafc6[3]](Role.Page)){this[_0xafc6[4]]= interface_;this[_0xafc6[5]]=  new Map();this[_0xafc6[6]]= this[_0xafc6[8]][_0xafc6[7]](this)}enable(){this[_0xafc6[13]]((link,href)=>{this[_0xafc6[5]][_0xafc6[9]](href,this[_0xafc6[8]](href));link[_0xafc6[12]](_0xafc6[10],this[_0xafc6[5]][_0xafc6[11]](href))})}disable(){this[_0xafc6[13]]((link,href)=>{link[_0xafc6[14]](_0xafc6[10],this[_0xafc6[5]][_0xafc6[11]](href))})}toggle(callback){const links=document[_0xafc6[16]](_0xafc6[15]);links[_0xafc6[18]]((link)=>{const href=link[_0xafc6[17]];callback(link,href)})}handleNavigation(urlPath){return (event)=>{console[_0xafc6[20]](_0xafc6[19],urlPath);event[_0xafc6[21]]();const path= new URL(urlPath)[_0xafc6[22]];this[_0xafc6[2]]();this[_0xafc6[4]][_0xafc6[25]]({messageType:MessageTypes[_0xafc6[24]][_0xafc6[23]],data:{path}})}}};class EditMode{constructor(){this[_0xafc6[0]]=  new ModeBase([ new EditableStyle(), new ClickInterception()])}enable(){this[_0xafc6[0]][_0xafc6[1]]()}disable(){this[_0xafc6[0]][_0xafc6[2]]()}};class EditableStyle{constructor(){this[_0xafc6[26]]= this[_0xafc6[27]][_0xafc6[7]](this);this[_0xafc6[28]]= this[_0xafc6[29]][_0xafc6[7]](this);this[_0xafc6[30]]= null}enable(){this[_0xafc6[30]]= document[_0xafc6[32]](_0xafc6[31]);this[_0xafc6[30]][_0xafc6[33]]= _0xafc6[34];document[_0xafc6[36]][_0xafc6[35]](this[_0xafc6[30]]);window[_0xafc6[12]](_0xafc6[37],this[_0xafc6[26]]);window[_0xafc6[12]](_0xafc6[38],this[_0xafc6[28]])}disable(){window[_0xafc6[14]](_0xafc6[37],this[_0xafc6[26]]);window[_0xafc6[14]](_0xafc6[38],this[_0xafc6[28]]);if(this[_0xafc6[30]]){this[_0xafc6[30]][_0xafc6[40]][_0xafc6[39]](this[_0xafc6[30]]);this[_0xafc6[30]]= null}}handleMouseover(event){let elems=document[_0xafc6[16]](_0xafc6[41]);[][_0xafc6[18]][_0xafc6[45]](elems,function(el){el[_0xafc6[44]][_0xafc6[43]](_0xafc6[42])});event[_0xafc6[47]][_0xafc6[44]][_0xafc6[46]](_0xafc6[42])}handleMouseout(_event){let elems=document[_0xafc6[16]](_0xafc6[41]);[][_0xafc6[18]][_0xafc6[45]](elems,function(el){el[_0xafc6[44]][_0xafc6[43]](_0xafc6[42])})}removeFrom(element){element[_0xafc6[44]][_0xafc6[43]](_0xafc6[42]);if(element[_0xafc6[44]][_0xafc6[48]]=== 0){element[_0xafc6[50]](_0xafc6[49])}}};class ClickInterception{constructor(interface_= Interface[_0xafc6[3]](Role.Page),domSelector=  new DOMSelector(),domStyle=  new DOMStyle()){this[_0xafc6[4]]= interface_;this[_0xafc6[51]]= domSelector;this[_0xafc6[52]]= domStyle;this[_0xafc6[53]]= this[_0xafc6[53]][_0xafc6[7]](this)}enable(){document[_0xafc6[36]][_0xafc6[12]](_0xafc6[10],this[_0xafc6[53]],false)}disable(){document[_0xafc6[36]][_0xafc6[14]](_0xafc6[10],this[_0xafc6[53]],false)}onClick(event){event[_0xafc6[54]]();event[_0xafc6[21]]();const style=this[_0xafc6[52]][_0xafc6[55]]({event});this[_0xafc6[4]][_0xafc6[25]]({messageType:MessageTypes[_0xafc6[24]][_0xafc6[56]],data:{elementChange: new ElementChange({selector:this[_0xafc6[51]][_0xafc6[57]]({event}),initialStyle:style})}})}};class ModeManager{constructor(editMode=  new EditMode(),interactMode=  new InteractMode()){this[_0xafc6[58]]= editMode;this[_0xafc6[59]]= interactMode}toggle(mode){this[_0xafc6[60]]();if(mode=== Modes[_0xafc6[61]]){this[_0xafc6[59]][_0xafc6[1]]()};if(mode=== Modes[_0xafc6[62]]){this[_0xafc6[58]][_0xafc6[1]]()}}clear(){this[_0xafc6[58]][_0xafc6[2]]();this[_0xafc6[59]][_0xafc6[2]]()}};class ModeBase{constructor(behaviorList= []){this[_0xafc6[63]]= behaviorList}enable(){this[_0xafc6[63]][_0xafc6[18]]((behavior)=>{return behavior[_0xafc6[1]]()})}disable(){this[_0xafc6[63]][_0xafc6[18]]((behavior)=>{return behavior[_0xafc6[2]]()})}};class EditionEnvironment{constructor(interface_= Interface[_0xafc6[3]](Role.Page),messageMapping=  new PageMessageMapping()[_0xafc6[3]]()){this[_0xafc6[4]]= interface_;this[_0xafc6[64]]= messageMapping}start(){this[_0xafc6[4]][_0xafc6[65]]({messageMapping:this[_0xafc6[64]]})}};class PageMessageMapping{constructor(elementLiveStyle=  new ElementLiveStyle(),contentTestLiveStyle=  new ContentTestLiveStyle(elementLiveStyle),modeManager=  new ModeManager()){this[_0xafc6[66]]= elementLiveStyle;this[_0xafc6[67]]= contentTestLiveStyle;this[_0xafc6[68]]= modeManager}build(){const loadContentTest=({data})=>{this[_0xafc6[67]][_0xafc6[69]](data)};const changeMode=({data})=>{console[_0xafc6[20]]({change:_0xafc6[70],data});this[_0xafc6[68]][_0xafc6[13]](data[_0xafc6[71]])};const changeElement=({data})=>{const {elementChange}=data;this[_0xafc6[66]][_0xafc6[69]]({elementChange})};return {[MessageTypes[_0xafc6[73]][_0xafc6[72]]]:loadContentTest,[MessageTypes[_0xafc6[73]][_0xafc6[74]]]:changeMode,[MessageTypes[_0xafc6[73]][_0xafc6[75]]]:changeElement}}};class EnvironmentFactory{constructor(liveEnv=  new LiveEnvironment(),editionEnv=  new EditionEnvironment()){this[_0xafc6[76]]= liveEnv;this[_0xafc6[77]]= editionEnv}create(){if(this[_0xafc6[78]]()){console[_0xafc6[20]](_0xafc6[79]);return this[_0xafc6[77]]};console[_0xafc6[20]](_0xafc6[80]);return this[_0xafc6[76]]}isEdition(){return this[_0xafc6[81]]()&& this[_0xafc6[82]]()}isInTridentABEditor(){return window[_0xafc6[88]][_0xafc6[87]][_0xafc6[17]][_0xafc6[86]](`${_0xafc6[83]}${Env[_0xafc6[84]]}${_0xafc6[85]}`)}isPageInsideIframe(){return window[_0xafc6[87]]!== window[_0xafc6[88]][_0xafc6[87]]}};class DOMStyle{read({event}){const element=event[_0xafc6[47]];const computedCssStyle=window[_0xafc6[89]](element);const cssStyle=element[_0xafc6[31]];return  new Style({tagName:element[_0xafc6[90]],text:element[_0xafc6[33]],fontFamily:computedCssStyle[_0xafc6[91]],fontColor:color(computedCssStyle[_0xafc6[92]]),fontWeight:computedCssStyle[_0xafc6[93]],fontSize:computedCssStyle[_0xafc6[94]],marginTop:computedCssStyle[_0xafc6[95]],marginBottom:computedCssStyle[_0xafc6[96]],marginLeft:computedCssStyle[_0xafc6[97]],marginRight:computedCssStyle[_0xafc6[98]],backgroundColor:color(cssStyle[_0xafc6[99]]),display:computedCssStyle[_0xafc6[100]],src:element[_0xafc6[101]],width:computedCssStyle[_0xafc6[102]],height:computedCssStyle[_0xafc6[103]]})}write({domElement,newStyle,selector}){domElement[_0xafc6[33]]= text();writeStyle(_0xafc6[92],newStyle[_0xafc6[104]],true);writeStyle(_0xafc6[93],newStyle[_0xafc6[93]]);writeStyle(_0xafc6[91],newStyle[_0xafc6[91]]);writeStyle(_0xafc6[94],newStyle[_0xafc6[94]]);writeStyle(_0xafc6[95],newStyle[_0xafc6[95]]);writeStyle(_0xafc6[96],newStyle[_0xafc6[96]]);writeStyle(_0xafc6[97],newStyle[_0xafc6[97]]);writeStyle(_0xafc6[98],newStyle[_0xafc6[98]]);writeStyle(_0xafc6[99],newStyle[_0xafc6[99]],true);writeStyle(_0xafc6[100],newStyle[_0xafc6[100]]);domElement[_0xafc6[101]]= newStyle[_0xafc6[101]];writeStyle(_0xafc6[102],newStyle[_0xafc6[102]]);writeStyle(_0xafc6[103],newStyle[_0xafc6[103]]);return selector;function text(){if(newStyle[_0xafc6[106]][_0xafc6[105]](0,3)!== _0xafc6[107]){return newStyle[_0xafc6[106]]};return newStyle[_0xafc6[106]][_0xafc6[105]](3,newStyle[_0xafc6[106]][_0xafc6[48]]- 4)}function writeStyle(property,value,isColor= false){function currentStyleValue(){return window[_0xafc6[89]](domElement)[property]}const currentValue=()=>{return isColor?color(currentStyleValue()):currentStyleValue()};if(currentValue()=== value){return};domElement[_0xafc6[31]][property]= value}}};function color(styleColor){function colorToHex(color){let hexadecimal=color.toString(16);return hexadecimal[_0xafc6[48]]=== 1?_0xafc6[108]+ hexadecimal:hexadecimal}function rgbColorToHex(rgbList){const [red,green,blue]=rgbList[_0xafc6[109]]((number)=>{return parseInt(number)});return _0xafc6[110]+ colorToHex(red)+ colorToHex(green)+ colorToHex(blue)}return styleColor=== _0xafc6[83]?styleColor:rgbColorToHex(styleColor[_0xafc6[111]](/\d+/g))}class DOMSelector{constructor(editableStyle=  new EditableStyle()){this[_0xafc6[112]]= editableStyle}find({event}){this[_0xafc6[112]][_0xafc6[113]](event[_0xafc6[47]]);return  new Selector({path:path(),outerHTML:event[_0xafc6[47]][_0xafc6[114]]});function path(){let items=Array[_0xafc6[117]](event[_0xafc6[116]]())[_0xafc6[115]](rejectIframeParent)[_0xafc6[109]](pathItemSelector);const firstIndex=items[_0xafc6[109]]((item,index)=>{return (item[_0xafc6[118]]!== _0xafc6[83]?index:undefined)})[_0xafc6[115]]((item)=>{return item!== undefined})[0];if(firstIndex!== undefined){items= items[_0xafc6[119]](0,firstIndex+ 1)};return items[_0xafc6[109]](elementToString)[_0xafc6[122]]()[_0xafc6[121]](_0xafc6[120])}function elementToString(pathItem){const {tag,id,class_}=pathItem;return `${_0xafc6[83]}${tag}${_0xafc6[83]}${id}${_0xafc6[83]}${class_}${_0xafc6[83]}`}function rejectIframeParent(pathItem){return pathItem[_0xafc6[123]]!== _0xafc6[124]&& pathItem[_0xafc6[125]]!== _0xafc6[126]}}select({selector}){if(selector[_0xafc6[127]]){return document[_0xafc6[129]](selector[_0xafc6[128]])};return document[_0xafc6[16]](selector[_0xafc6[128]])[_0xafc6[131]](selector[_0xafc6[130]])}};function pathItemSelector(pathItem){return {tag:tag(),id:id(),class_:class_()};function tag(){return pathItem[_0xafc6[132]]}function id(){if(pathItem[_0xafc6[118]]=== _0xafc6[83]){return _0xafc6[83]};return `${_0xafc6[110]}${pathItem[_0xafc6[118]]}${_0xafc6[83]}`}function class_(){if(!pathItem[_0xafc6[44]]){return _0xafc6[83]};if(pathItem[_0xafc6[44]][_0xafc6[133]]=== _0xafc6[83]){return _0xafc6[83]};return Array[_0xafc6[117]](pathItem[_0xafc6[44]])[_0xafc6[109]](readClass)[_0xafc6[115]]((class_)=>{return !!class_})[_0xafc6[121]](_0xafc6[83])}}function readClass(item){return `${_0xafc6[134]}${item}${_0xafc6[83]}`}class ElementLiveStyle{constructor(domSelector=  new DOMSelector(),domStyle=  new DOMStyle(),interface_){this[_0xafc6[51]]= domSelector;this[_0xafc6[52]]= domStyle;this[_0xafc6[4]]= interface_}apply({elementChange:{selector,newStyle}}){const run=(trial= 0)=>{const domElement=this[_0xafc6[51]][_0xafc6[135]]({selector});if(!domElement){return setTimeout(run,0)};console[_0xafc6[20]]({info:_0xafc6[136],selector});return this[_0xafc6[52]][_0xafc6[137]]({domElement,newStyle,selector})};return run()}};class ContentTestLiveStyle{constructor(elementLiveStyle=  new ElementLiveStyle()){this[_0xafc6[66]]= elementLiveStyle}apply({contentTest,urlPath}){contentTest[_0xafc6[139]][_0xafc6[18]]((elementChange)=>{if(urlPath=== elementChange[_0xafc6[138]]){this[_0xafc6[66]][_0xafc6[69]]({elementChange})}})}};class ClientVersionLocalStorageRepository{find({contentTest}){const key=this[_0xafc6[140]]({contentTest});const item=JSON[_0xafc6[142]](localStorage[_0xafc6[141]](key));if(item&&  !this[_0xafc6[143]](item)){return item}}create({clientVersion,contentTest}){return this[_0xafc6[144]]({clientVersion:{...clientVersion,created_at: new Date()},contentTest})}update({clientVersion,contentTest}){return this[_0xafc6[144]]({clientVersion:{...clientVersion,updated_at: new Date()},contentTest})}save({clientVersion,contentTest}){const key=this[_0xafc6[140]]({contentTest});localStorage[_0xafc6[146]](key,JSON[_0xafc6[145]](clientVersion));return clientVersion}key({contentTest}){return `${_0xafc6[147]}${contentTest[_0xafc6[148]]}${_0xafc6[83]}`}secondsToExpire(){return 60* 60}expired(item){const savedAt= new Date(item[_0xafc6[149]]);savedAt[_0xafc6[152]](savedAt[_0xafc6[150]]()+ this[_0xafc6[151]]());return savedAt<  new Date()}};class ClientVersionManager{constructor(repository=  new ClientVersionLocalStorageRepository()){this[_0xafc6[153]]= repository}get({contentTest}){return this[_0xafc6[153]][_0xafc6[57]]({contentTest})|| this[_0xafc6[154]]({contentTest})}create({contentTest}){const clientVersion=this[_0xafc6[3]]();return this[_0xafc6[153]][_0xafc6[154]]({contentTest,clientVersion})}build(){return {version:Math[_0xafc6[155]]()< 0.5?_0xafc6[15]:_0xafc6[156]}}};class TimeOnPageMetric{constructor(api=  new ContentTestAPI()){this[_0xafc6[157]]= api}collect({contentTest,clientVersion}){const startTime= new Date();window[_0xafc6[12]](_0xafc6[161],(event)=>{const endTime= new Date();const timeSpent=endTime- startTime;this[_0xafc6[162]]({contentTest,clientVersion,timeSpent})})}callAPI({contentTest,clientVersion,timeSpent}){this[_0xafc6[157]][_0xafc6[163]]({contentTest,clientVersion,timeSpent})}};class BounceRateMetric{constructor(api=  new ContentTestAPI(),clientVersionRepository=  new ClientVersionLocalStorageRepository()){this[_0xafc6[157]]= api;this[_0xafc6[158]]= clientVersionRepository}collect({contentTest,clientVersion}){let hasActivity=false;const registerActivity=()=>{return hasActivity= true};document[_0xafc6[12]](_0xafc6[10],registerActivity);document[_0xafc6[12]](_0xafc6[164],registerActivity);document[_0xafc6[12]](_0xafc6[165],(event)=>{const {tagName,contentEditable}=event[_0xafc6[166]];if(tagName=== _0xafc6[167]|| tagName=== _0xafc6[168]|| contentEditable=== _0xafc6[169]){registerActivity()}});window[_0xafc6[12]](_0xafc6[161],()=>{this[_0xafc6[162]]({contentTest,clientVersion,isBounce:!hasActivity})})}callAPI({contentTest,clientVersion,isBounce}){this[_0xafc6[157]][_0xafc6[170]]({contentTest,clientVersion,isBounce})}};class ContentTestApp{static start(){const domain=_0xafc6[171];console[_0xafc6[20]](_0xafc6[172],{Env});if(Env[_0xafc6[173]]&&  !Env[_0xafc6[175]][_0xafc6[174]](domain)){return console[_0xafc6[20]](`${_0xafc6[176]}${domain}${_0xafc6[177]}`)};const environment= new EnvironmentFactory()[_0xafc6[154]]();environment[_0xafc6[178]](domain)}};class LiveEnvironment{constructor(api=  new ContentTestAPI(),liveStyle=  new ContentTestLiveStyle(),clientVersionManager=  new ClientVersionManager(),timeOnPageMetric=  new TimeOnPageMetric(),bounceRateMetric=  new BounceRateMetric()){this[_0xafc6[157]]= api;this[_0xafc6[179]]= liveStyle;this[_0xafc6[180]]= clientVersionManager;this[_0xafc6[182]]= timeOnPageMetric;this[_0xafc6[183]]= bounceRateMetric;this[_0xafc6[128]]= window[_0xafc6[87]][_0xafc6[22]]}start(domain){const contentTest=this[_0xafc6[184]](domain);if(!contentTest|| contentTest[_0xafc6[185]]!== _0xafc6[186]){console[_0xafc6[20]](_0xafc6[187]);return};const clientVersion=this[_0xafc6[188]]({contentTest});console[_0xafc6[20]](_0xafc6[189],clientVersion[_0xafc6[190]]);this[_0xafc6[191]]({contentTest,clientVersion});if(this[_0xafc6[192]](clientVersion)){this[_0xafc6[193]](contentTest)}}shouldShowContentTestVersion(clientVersion){return clientVersion[_0xafc6[190]]=== _0xafc6[156]}applyContentTestStyle(contentTest){this[_0xafc6[179]][_0xafc6[69]]({contentTest,urlPath:this[_0xafc6[128]]})}getClientVersion({contentTest}){return this[_0xafc6[180]][_0xafc6[11]]({contentTest})}findContentTest(domain){return this[_0xafc6[157]][_0xafc6[57]](domain)}track({contentTest,clientVersion}){const thisPathHasChanges=()=>{return contentTest[_0xafc6[139]][_0xafc6[109]]((change)=>{return change[_0xafc6[138]]})[_0xafc6[174]](this[_0xafc6[128]])};if(!thisPathHasChanges()){return};this[_0xafc6[163]]({contentTest,clientVersion});this[_0xafc6[170]]({contentTest,clientVersion})}trackTimeOnPage({contentTest,clientVersion}){this[_0xafc6[182]][_0xafc6[194]]({contentTest,clientVersion})}trackBounceRate({contentTest,clientVersion}){this[_0xafc6[183]][_0xafc6[194]]({contentTest,clientVersion})}};class ContentTestAPI{find(domain){const url=`${_0xafc6[83]}${Env[_0xafc6[84]]}${_0xafc6[195]}${domain}${_0xafc6[83]}`;return JSON[_0xafc6[142]](httpGet(url))[_0xafc6[196]];function httpGet(theUrl){let xmlHttp= new XMLHttpRequest();xmlHttp[_0xafc6[198]](_0xafc6[197],theUrl,false);xmlHttp[_0xafc6[25]](null);return xmlHttp[_0xafc6[199]]}}trackTimeOnPage({contentTest,clientVersion,timeSpent}){fetch(`${_0xafc6[83]}${Env[_0xafc6[84]]}${_0xafc6[206]}${contentTest[_0xafc6[148]]}${_0xafc6[212]}`,{keepalive:true,method:_0xafc6[208],headers:{'Content-Type':_0xafc6[209]},body:JSON[_0xafc6[145]]({timeSpent,clientVersion})})[_0xafc6[204]]((response)=>{return response[_0xafc6[205]]()})[_0xafc6[204]]((data)=>{console[_0xafc6[20]](_0xafc6[211],data)})[_0xafc6[202]]((error)=>{console[_0xafc6[201]](_0xafc6[210],error)})}trackBounceRate({contentTest,clientVersion,isBounce}){fetch(`${_0xafc6[83]}${Env[_0xafc6[84]]}${_0xafc6[206]}${contentTest[_0xafc6[148]]}${_0xafc6[213]}`,{keepalive:true,method:_0xafc6[208],headers:{'Content-Type':_0xafc6[209]},body:JSON[_0xafc6[145]]({isBounce,clientVersion})})[_0xafc6[204]]((response)=>{return response[_0xafc6[205]]()})[_0xafc6[204]]((data)=>{console[_0xafc6[20]](_0xafc6[211],data)})[_0xafc6[202]]((error)=>{console[_0xafc6[201]](_0xafc6[210],error)})}};function MessageReader({messageMapping}){return (event)=>{if(event[_0xafc6[215]][_0xafc6[214]]!== Source[_0xafc6[216]]){return};const message=event[_0xafc6[215]];const action=messageMapping[message[_0xafc6[217]]];action({data:message[_0xafc6[215]]})}}class Interface{static build(role,childWindow){const otherWindow=(role=== Role[_0xafc6[24]])?window[_0xafc6[88]]:childWindow;return  new Interface({otherWindow,myWindow:window,myRole:role})}constructor({otherWindow,myWindow,myRole}){this[_0xafc6[218]]= otherWindow;this[_0xafc6[219]]= myWindow;this[_0xafc6[220]]= myRole}send({messageType,data}){console[_0xafc6[20]](_0xafc6[221],{from:this[_0xafc6[220]],messageType,data});const message= new Message({role:this[_0xafc6[220]],messageType,data});this[_0xafc6[218]][_0xafc6[223]](message,_0xafc6[222])}subscribeToMessages({messageMapping}){const messageReader=MessageReader({messageMapping});this[_0xafc6[219]][_0xafc6[12]](_0xafc6[224],messageReader,false)}};const Modes={Interact:_0xafc6[225],Edit:_0xafc6[226]};function Message({role,messageType,data}){this[_0xafc6[227]]= role;this[_0xafc6[217]]= messageType;this[_0xafc6[215]]= data|| {};this[_0xafc6[214]]= Source[_0xafc6[216]]}const Source={ContentEdition:_0xafc6[228]};const Role={Page:_0xafc6[229],Editor:_0xafc6[230]};const MessageTypes={Page:{ElementSelected:_0xafc6[231],ElementSelectorChanged:_0xafc6[232],UrlPathChanged:_0xafc6[233]},Editor:{EditorOpened:_0xafc6[234],ModeChanged:_0xafc6[235],ElementChanged:_0xafc6[236]}};function ElementChange({selector,initialStyle}){this[_0xafc6[237]]=  new Style(initialStyle);this[_0xafc6[238]]=  new Selector(selector);this[_0xafc6[239]]=  new Style(initialStyle)}function Selector({path,outerHTML}){this[_0xafc6[128]]= path;this[_0xafc6[114]]= outerHTML;this[_0xafc6[127]]= isUnique();this[_0xafc6[130]]= index();function isUnique(){return allElementsInPath()[_0xafc6[48]]=== 1}function index(){if(isUnique()){return 0};return allElementsInPath()[_0xafc6[240]]((element)=>{return element[_0xafc6[114]]=== outerHTML})}function allElementsInPath(){return Array[_0xafc6[117]](document[_0xafc6[16]](path))}}function Style({tagName,text,fontFamily,fontColor,fontWeight,fontSize,marginTop,marginBottom,marginLeft,marginRight,backgroundColor,display,src,width,height}){this[_0xafc6[90]]= tagName;this[_0xafc6[106]]= text;this[_0xafc6[91]]= fontFamily;this[_0xafc6[104]]= fontColor;this[_0xafc6[93]]= fontWeight;this[_0xafc6[94]]= fontSize;this[_0xafc6[95]]= marginTop;this[_0xafc6[96]]= marginBottom;this[_0xafc6[97]]= marginLeft;this[_0xafc6[98]]= marginRight;this[_0xafc6[99]]= backgroundColor;this[_0xafc6[100]]= display;this[_0xafc6[101]]= src;this[_0xafc6[102]]= width;this[_0xafc6[103]]= height}const Env={"API_HOST":_0xafc6[241],"RESTRICT_STORES":false,"ALLOWED_STORES":[_0xafc6[242],_0xafc6[243]]};ContentTestApp[_0xafc6[178]]()
+</script>
+
+<div id="trident-ab-app-extension" style="display: none"></div>
+<!-- END app block --><script src="https://cdn.shopify.com/extensions/019c6b7d-14a0-73ba-911c-2d45eb4d909f/trident_ab_testing-35/assets/script.js" type="text/javascript" defer="defer"></script>
+<link href="https://cdn.shopify.com/extensions/019c6b7d-14a0-73ba-911c-2d45eb4d909f/trident_ab_testing-35/assets/style.css" rel="stylesheet" type="text/css" media="all">
+<link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
+<script>(function(){if ("sendBeacon" in navigator && "performance" in window) {try {var session_token_from_headers = performance.getEntriesByType('navigation')[0].serverTiming.find(x => x.name == '_s').description;} catch {var session_token_from_headers = undefined;}var session_cookie_matches = document.cookie.match(/_shopify_s=([^;]*)/);var session_token_from_cookie = session_cookie_matches && session_cookie_matches.length === 2 ? session_cookie_matches[1] : "";var session_token = session_token_from_headers || session_token_from_cookie || "";function handle_abandonment_event(e) {var entries = performance.getEntries().filter(function(entry) {return /monorail-edge.shopifysvc.com/.test(entry.name);});if (!window.abandonment_tracked && entries.length === 0) {window.abandonment_tracked = true;var currentMs = Date.now();var navigation_start = performance.timing.navigationStart;var payload = {shop_id: 58004766795,url: window.location.href,navigation_start,duration: currentMs - navigation_start,session_token,page_type: "404"};window.navigator.sendBeacon("https://monorail-edge.shopifysvc.com/v1/produce", JSON.stringify({schema_id: "online_store_buyer_site_abandonment/1.1",payload: payload,metadata: {event_created_at_ms: currentMs,event_sent_at_ms: currentMs}}));}}window.addEventListener('pagehide', handle_abandonment_event);}}());</script>
+<script>
+  window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
+</script>
+<script id="web-pixels-manager-setup">(function e(e,d,r,n,o){if(void 0===o&&(o={}),!Boolean(null===(a=null===(i=window.Shopify)||void 0===i?void 0:i.analytics)||void 0===a?void 0:a.replayQueue)){var i,a;window.Shopify=window.Shopify||{};var t=window.Shopify;t.analytics=t.analytics||{};var s=t.analytics;s.replayQueue=[],s.publish=function(e,d,r){return s.replayQueue.push([e,d,r]),!0};try{self.performance.mark("wpm:start")}catch(e){}var l=function(){var e={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(13[5-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(13[5-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(13[3-9]|1[4-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/},d=e.modern,r=e.legacy,n=navigator.userAgent;return n.match(d)?"modern":n.match(r)?"legacy":"unknown"}(),u="modern"===l?"modern":"legacy",c=(null!=n?n:{modern:"",legacy:""})[u],f=function(e){return[e.baseUrl,"/wpm","/b",e.hashVersion,"modern"===e.buildTarget?"m":"l",".js"].join("")}({baseUrl:d,hashVersion:r,buildTarget:u}),m=function(e){var d=e.version,r=e.bundleTarget,n=e.surface,o=e.pageUrl,i=e.monorailEndpoint;return{emit:function(e){var a=e.status,t=e.errorMsg,s=(new Date).getTime(),l=JSON.stringify({metadata:{event_sent_at_ms:s},events:[{schema_id:"web_pixels_manager_load/3.1",payload:{version:d,bundle_target:r,page_url:o,status:a,surface:n,error_msg:t},metadata:{event_created_at_ms:s}}]});if(!i)return console&&console.warn&&console.warn("[Web Pixels Manager] No Monorail endpoint provided, skipping logging."),!1;try{return self.navigator.sendBeacon.bind(self.navigator)(i,l)}catch(e){}var u=new XMLHttpRequest;try{return u.open("POST",i,!0),u.setRequestHeader("Content-Type","text/plain"),u.send(l),!0}catch(e){return console&&console.warn&&console.warn("[Web Pixels Manager] Got an unhandled error while logging to Monorail."),!1}}}}({version:r,bundleTarget:l,surface:e.surface,pageUrl:self.location.href,monorailEndpoint:e.monorailEndpoint});try{o.browserTarget=l,function(e){var d=e.src,r=e.async,n=void 0===r||r,o=e.onload,i=e.onerror,a=e.sri,t=e.scriptDataAttributes,s=void 0===t?{}:t,l=document.createElement("script"),u=document.querySelector("head"),c=document.querySelector("body");if(l.async=n,l.src=d,a&&(l.integrity=a,l.crossOrigin="anonymous"),s)for(var f in s)if(Object.prototype.hasOwnProperty.call(s,f))try{l.dataset[f]=s[f]}catch(e){}if(o&&l.addEventListener("load",o),i&&l.addEventListener("error",i),u)u.appendChild(l);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(l)}}({src:f,async:!0,onload:function(){if(!function(){var e,d;return Boolean(null===(d=null===(e=window.Shopify)||void 0===e?void 0:e.analytics)||void 0===d?void 0:d.initialized)}()){var d=window.webPixelsManager.init(e)||void 0;if(d){var r=window.Shopify.analytics;r.replayQueue.forEach((function(e){var r=e[0],n=e[1],o=e[2];d.publishCustomEvent(r,n,o)})),r.replayQueue=[],r.publish=d.publishCustomEvent,r.visitor=d.visitor,r.initialized=!0}}},onerror:function(){return m.emit({status:"failed",errorMsg:"".concat(f," has failed to load")})},sri:function(e){var d=/^sha384-[A-Za-z0-9+/=]+$/;return"string"==typeof e&&d.test(e)}(c)?c:"",scriptDataAttributes:o}),m.emit({status:"loading"})}catch(e){m.emit({status:"failed",errorMsg:(null==e?void 0:e.message)||"Unknown error"})}}})({shopId: 58004766795,storefrontBaseUrl: "https://mgmotor.com.au",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://monorail-edge.shopifysvc.com/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["72028870","2dca8a86","d5bdd5d0","5476ea20","5acaffe6"],webPixelsConfigList: [{"id":"559317067","configuration":"{\"accountID\":\"123\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"2a98da28dce24b37806b222dc485db3a","type":"APP","apiClientId":5448063,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0450","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0450","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"MG Australia","paymentSettings":{"currencyCode":"AUD"},"myshopifyDomain":"mgmotorau.myshopify.com","countryCode":"AU","storefrontUrl":"https:\/\/mgmotor.com.au"},"customer":null,"cart":null,"checkout":null,"productVariants":[],"purchasingCompany":null},},"https://mgmotor.com.au/cdn","d93fb6acwa1fec5e6p3f0901a3m63922e87",{"modern":"","legacy":""},{"trekkieShim":true,"shopId":"58004766795","storefrontBaseUrl":"https:\/\/mgmotor.com.au","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"72028870\", \"2dca8a86\", \"d5bdd5d0\", \"5476ea20\", \"5acaffe6\"]","isMerchantRequest":"false","hashVersion":"d93fb6acwa1fec5e6p3f0901a3m63922e87","publish":"custom","events":"[[\"page_viewed\",{}]]"});</script><script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'AUD';
+  var meta = {"page":{"requestId":"a028d49b-911e-4a49-ae0f-f4e3986280d9-1777498872"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }
+</script>
+<script class="analytics">
+  (function () {
+    var customDocumentWrite = function(content) {
+      var jquery = null;
+
+      if (window.jQuery) {
+        jquery = window.jQuery;
+      } else if (window.Checkout && window.Checkout.$) {
+        jquery = window.Checkout.$;
+      }
+
+      if (jquery) {
+        jquery('body').append(content);
+      }
+    };
+
+    var hasLoggedConversion = function(token) {
+      if (token) {
+        return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+      }
+      return false;
+    }
+
+    var setCookieIfConversion = function(token) {
+      if (token) {
+        var twoMonthsFromNow = new Date(Date.now());
+        twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+        document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+      }
+    }
+
+    var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+    window.ShopifyAnalytics.lib.trekkie = window.trekkie;
+    if (trekkie.integrations) {
+      return;
+    }
+    trekkie.methods = [
+      'identify',
+      'page',
+      'ready',
+      'track',
+      'trackForm',
+      'trackLink'
+    ];
+    trekkie.factory = function(method) {
+      return function() {
+        var args = Array.prototype.slice.call(arguments);
+        args.unshift(method);
+        trekkie.push(args);
+        if (window.__TREKKIE_SHIM_QUEUE && (method == 'track' || method == 'page')) {
+          try {
+            window.__TREKKIE_SHIM_QUEUE.push({
+              from: 'trekkie-stub',
+              method: method,
+              args: args.slice(1)
+            });
+          } catch (e) {
+            // no-op
+          }
+        }
+        return trekkie;
+      };
+    };
+    for (var i = 0; i < trekkie.methods.length; i++) {
+      var key = trekkie.methods[i];
+      trekkie[key] = trekkie.factory(key);
+    }
+    trekkie.load = function(config) {
+      trekkie.config = config || {};
+      trekkie.config.initialDocumentCookie = document.cookie;
+      var first = document.getElementsByTagName('script')[0];
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.onerror = function(e) {
+  var scriptFallback = document.createElement('script');
+  scriptFallback.type = 'text/javascript';
+  scriptFallback.onerror = function(error) {
+          var Monorail = {
+      produce: function produce(monorailDomain, schemaId, payload) {
+        var currentMs = new Date().getTime();
+        var event = {
+          schema_id: schemaId,
+          payload: payload,
+          metadata: {
+            event_created_at_ms: currentMs,
+            event_sent_at_ms: currentMs
+          }
+        };
+        return Monorail.sendRequest("https://" + monorailDomain + "/v1/produce", JSON.stringify(event));
+      },
+      sendRequest: function sendRequest(endpointUrl, payload) {
+        // Try the sendBeacon API
+        if (window && window.navigator && typeof window.navigator.sendBeacon === 'function' && typeof window.Blob === 'function' && !Monorail.isIos12()) {
+          var blobData = new window.Blob([payload], {
+            type: 'text/plain'
+          });
+
+          if (window.navigator.sendBeacon(endpointUrl, blobData)) {
+            return true;
+          } // sendBeacon was not successful
+
+        } // XHR beacon
+
+        var xhr = new XMLHttpRequest();
+
+        try {
+          xhr.open('POST', endpointUrl);
+          xhr.setRequestHeader('Content-Type', 'text/plain');
+          xhr.send(payload);
+        } catch (e) {
+          console.log(e);
+        }
+
+        return false;
+      },
+      isIos12: function isIos12() {
+        return window.navigator.userAgent.lastIndexOf('iPhone; CPU iPhone OS 12_') !== -1 || window.navigator.userAgent.lastIndexOf('iPad; CPU OS 12_') !== -1;
+      }
+    };
+    Monorail.produce('monorail-edge.shopifysvc.com',
+      'trekkie_storefront_load_errors/1.1',
+      {shop_id: 58004766795,
+      theme_id: 130061303883,
+      app_name: "storefront",
+      context_url: window.location.href,
+      source_url: "//mgmotor.com.au/cdn/s/trekkie.storefront.40cf76d5f324d17d3a4347e25c36a3e219ef9f79.min.js"});
+
+  };
+  scriptFallback.async = true;
+  scriptFallback.src = '//mgmotor.com.au/cdn/s/trekkie.storefront.40cf76d5f324d17d3a4347e25c36a3e219ef9f79.min.js';
+  first.parentNode.insertBefore(scriptFallback, first);
+};
+script.async = true;
+script.src = '//mgmotor.com.au/cdn/s/trekkie.storefront.40cf76d5f324d17d3a4347e25c36a3e219ef9f79.min.js';
+first.parentNode.insertBefore(script, first);
+
+    };
+    trekkie.load(
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":58004766795,"isMerchantRequest":null,"themeId":130061303883,"themeCityHash":"11369654943267487989","contentLanguage":"en","currency":"AUD","eventMetadataId":"6ea7255f-76f5-4251-b154-b9d2e5481f56"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["b5387b81","d5bdd5d0"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":false,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+    );
+
+    var loaded = false;
+    trekkie.ready(function() {
+      if (loaded) return;
+      loaded = true;
+
+      window.ShopifyAnalytics.lib = window.trekkie;
+
+      var originalDocumentWrite = document.write;
+      document.write = customDocumentWrite;
+      try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+      document.write = originalDocumentWrite;
+
+      window.ShopifyAnalytics.lib.page(null,{"requestId":"a028d49b-911e-4a49-ae0f-f4e3986280d9-1777498872","shopifyEmitted":true});
+
+      var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+      var token = match? match[1]: undefined;
+      if (!hasLoggedConversion(token)) {
+        setCookieIfConversion(token);
+        
+      }
+    });
+
+    var eventsListenerScript = document.createElement('script');
+    eventsListenerScript.async = true;
+    eventsListenerScript.src = "//mgmotor.com.au/cdn/shopifycloud/storefront/assets/shop_events_listener-3da45d37.js";
+    document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+})();</script>
+<script
+  defer
+  src="https://mgmotor.com.au/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.3.1.min.js"
+  data-application="storefront-renderer"
+  data-shop-id="58004766795"
+  data-render-region="gcp-europe-west1"
+  data-page-type="404"
+  data-theme-instance-id="130061303883"
+  data-theme-name="Dawn"
+  data-theme-version="15.0.0"
+  data-monorail-region="shop_domain"
+  data-resource-timing-sampling-rate="10"
+  data-shs="true"
+  data-shs-beacon="true"
+  data-shs-export-with-fetch="true"
+  data-shs-logs-sample-rate="1"
+  data-shs-beacon-endpoint="https://mgmotor.com.au/api/collect"
+></script>
+</head>
+
+  <body class="gradient">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-KQGFDMZ"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="skip-to-content-link button visually-hidden" href="#MainContent">
+      Skip to content
+    </a><!-- BEGIN sections: header-group -->
+<div id="shopify-section-sections--16087410311243__announcement-bar" class="shopify-section shopify-section-group-header-group announcement-bar-section"><link href="//mgmotor.com.au/cdn/shop/t/13/assets/component-slideshow.css?v=170654395204511176521740470109" rel="stylesheet" type="text/css" media="all" />
+<link href="//mgmotor.com.au/cdn/shop/t/13/assets/component-slider.css?v=14039311878856620671740470109" rel="stylesheet" type="text/css" media="all" />
+
+
+<div
+  class="utility-bar color-scheme-1 gradient"
+  
+>
+  <div class="page-width utility-bar__grid"><div class="localization-wrapper">
+</div>
+  </div>
+</div>
+
+
+</div><div id="shopify-section-sections--16087410311243__header" class="shopify-section shopify-section-group-header-group section-header"><link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-list-menu.css?v=151968516119678728991740470109" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-search.css?v=165164710990765432851742976641" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-menu-drawer.css?v=110695408305392539491740470109" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-cart-notification.css?v=54116361853792938221740470109" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-cart-items.css?v=127384614032664249911740470109" media="print" onload="this.media='all'"><link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-price.css?v=70172745017360139101740470109" media="print" onload="this.media='all'"><link rel="stylesheet" href="//mgmotor.com.au/cdn/shop/t/13/assets/component-mega-menu.css?v=170815665616301218431742548912" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+ <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script><style>
+
+
+   /* ********mega-menu-comming soon styling************  */
+  .coming-soon-text{
+    /* position: absolute;
+    top: 0px; */
+    width:100px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    /* right: 0px; */
+    background: #b2b2b2;
+    /* padding: 0.40rem 1rem; */
+    border-radius: 72px;
+  }
+  .coming-soon-text p{
+    color: #ffffff;
+    text-transform:uppercase;
+    line-height: 20px;
+    font-size:8px;
+    margin:0px;
+  }
+  .circle-coming-soon{
+    height:5px;
+    width:5px;
+    background:#b1b1b1;
+    border-radius:100%;
+    display:block!important;
+  }
+   /* ********end mega-menu-comming soon styling************  */
+
+  
+  header-drawer {
+    justify-self: start;
+    margin-left: -1.2rem;
+  }
+ 
+
+ 
+@media screen and (min-width: 990px) {
+      header-drawer {
+        display: none;
+      }
+    }.menu-drawer-container {
+    display: flex;
+  }
+
+  .list-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .list-menu--inline {
+    display: inline-flex;
+    flex-wrap: wrap;
+  }
+
+  summary.list-menu__item {
+    padding-right: 2.7rem;
+  }
+
+  .list-menu__item {
+    display: flex;
+    align-items: center;
+    line-height: calc(1 + 0.3 / var(--font-body-scale));
+  }
+
+  .list-menu__item--link {
+    text-decoration: none;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+    line-height: calc(1 + 0.8 / var(--font-body-scale));
+  }
+  .mg-mega-menu-product-item a:hover{
+    color:#000;
+  }
+  @media screen and (min-width: 750px) {
+    .list-menu__item--link {
+      padding-bottom: 0.5rem;
+      padding-top: 0.5rem;
+    }
+  }.mega_menu_img img{
+  max-width:100%;
+  height: 420px;
+  width:100%;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  object-fit: cover;
+  text-decoration: none;
+  transition: transform var(--duration-long) ease;
+}
+.mega_menu_img{
+  padding-bottom: 20px;
+}
+.mega_menu_img .mega-menu__link{
+  padding-top: 0;
+}
+.mega_menu_img div{
+  text-align: center;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+}
+
+.mega_menu_img .title{
+ padding-top: 0.8rem;
+ font-size: 1.5rem;
+}
+.mega_menu_img img{
+  transition: transform 0.5s ease;
+}
+.mega-menu__list {
+    gap: 0;
+    display: flex;
+    padding: 0;
+    /* flex-wrap: wrap; */
+    justify-content: space-around;
+    row-gap: 20px;
+}
+   .mg-custom-mega-menu-collection-products{
+    width: 86%;
+  }
+  .mega-menu__list img{
+    border-radius:16px;
+  }
+  .mega-menu-swiper .swiper-slide{
+    width:auto!important;
+  }
+  .mg-mega-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 5px; /* Spacing between grid items */
+}
+
+.mg-mega-menu-product-item {
+  text-align: center;
+  padding: 10px;
+  /* border: 1px solid #ddd; */
+  background: #fff;
+  border-radius: 5px;
+}
+
+.mg-mega-menu-product-item img {
+  display: block;
+  margin: 0 auto 10px;
+  max-width: 100%;
+  height: auto;
+}
+.mg-mega-menu-product-item a{
+  text-decoration:none;
+  color:#000;
+  font-size:14px;
+}
+  .mega-menu__link[href="/collections/explore-all-vehicles"] {
+    font-weight: bold;
+}
+
+#HeaderMenu-owners-owners > .mega-menu__link:hover {
+    text-decoration: none!important;
+}
+@media (min-width: 768px) {
+  .mega-menu__list > li{
+      list-style: none;
+      display: block;
+      flex: 0 0 auto;
+      padding-right: 15px;  
+  }
+
+.mega_menu_img.slide{
+    flex: 0 0 260px;
+    max-width: 100%;
+    margin: 0;
+    padding-right: 15px;
+    scroll-snap-align: start;
+}
+.mega_menu_img.slide:first-child{
+    padding-left: 0;
+}
+.js .menu-drawer__submenu{
+  z-index: 2;
+}
+.mega-menu-swiper{
+  margin-top: 15px; 
+  padding: 0 3rem;
+}  
+
+.mega-menu-swiper .mega-menu__link .title{
+  text-align: start;
+}
+  .custom-position-for-mega-text{
+    position:relative;
+  }
+  .custom-absolute-for-mega-text{
+        position: absolute;
+        width: 90%;
+        bottom: 5%;
+        left: 5%;
+        text-align: left !important;
+        padding: 2rem 2rem !important;
+        border-radius: 16px;
+  }
+  .custom-menga-menu-desp h2{
+    font-size:22px;
+    text-align:left;
+  }
+  
+  .custom-menga-menu-desp p{
+    font-size:14px;
+  }
+
+#HeaderMenu-owners-owners > .mega-menu__link:hover {
+    text-decoration: none !important;
+}
+#HeaderMenu-vehicles-body-type-powertrain > .mega-menu__link:hover {
+    text-decoration: none !important;
+}
+   #HeaderMenu-explore-explore-by > .mega-menu__link{
+    text-decoration: none !important;
+  }
+</style><style data-shopify>.header {
+    padding: 10px 3rem 10px 3rem;
+  }
+
+  .section-header {
+    position: sticky; /* This is for fixing a Safari z-index issue. PR #2147 */
+    margin-bottom: 0px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-header {
+      margin-bottom: 0px;
+    }
+  }
+
+  @media screen and (min-width: 990px) {
+    .header {
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+  }
+    /* @media screen and (max-width: 768px) {
+   .shopify-section.shopify-section-group-header-group.section-header.shopify-section-header-sticky.menu-open .custom-location-header-icon .icon-location{
+     display:none!important;
+   }
+      .shopify-section.shopify-section-group-header-group.section-header.shopify-section-header-sticky.menu-open .icon-hamburger{
+     display:none!important;
+   }
+  } */</style><script src="//mgmotor.com.au/cdn/shop/t/13/assets/details-disclosure.js?v=13653116266235556501740470109" defer="defer"></script>
+<script src="//mgmotor.com.au/cdn/shop/t/13/assets/details-modal.js?v=25581673532751508451740470109" defer="defer"></script>
+<script src="//mgmotor.com.au/cdn/shop/t/13/assets/cart-notification.js?v=133508293167896966491740470109" defer="defer"></script>
+<script src="//mgmotor.com.au/cdn/shop/t/13/assets/search-form.js?v=133129549252120666541740470109" defer="defer"></script><svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+  <symbol id="icon-search" viewbox="0 0 18 19" fill="none">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 112.85 3.5a5.784 5.784 0 018.18 8.18zm.26 1.12a6.78 6.78 0 11.72-.7l5.4 5.4a.5.5 0 11-.71.7l-5.41-5.4z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="icon-reset" class="icon icon-close"  fill="none" viewBox="0 0 18 18" stroke="currentColor">
+    <circle r="8.5" cy="9" cx="9" stroke-opacity="0.2"/>
+    <path d="M6.82972 6.82915L1.17193 1.17097" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/>
+    <path d="M1.22896 6.88502L6.77288 1.11523" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/>
+  </symbol>
+
+  <symbol id="icon-close" class="icon icon-close" fill="none" viewBox="0 0 18 17">
+    <path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor">
+  </symbol>
+</svg>
+
+<sticky-header data-sticky-type="always" class="header-wrapper color-scheme-4 gradient header-wrapper--border-bottom"><header class="header header--middle-left header--mobile-center   header--has-menu header--has-account">
+
+<header-drawer data-breakpoint="tablet">
+  <details id="Details-menu-drawer-container" class="menu-drawer-container">
+    <summary
+      class="header__icon header__icon--menu header__icon--summary link focus-inset"
+      aria-label="Menu"
+    >
+      <span>
+        <svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-hamburger"
+  fill="none"
+  viewBox="0 0 18 16"
+>
+  <path d="M1 .5a.5.5 0 100 1h15.71a.5.5 0 000-1H1zM.5 8a.5.5 0 01.5-.5h15.71a.5.5 0 010 1H1A.5.5 0 01.5 8zm0 7a.5.5 0 01.5-.5h15.71a.5.5 0 010 1H1a.5.5 0 01-.5-.5z" fill="currentColor">
+</svg>
+
+        <svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-close"
+  fill="none"
+  viewBox="0 0 18 17"
+>
+  <path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor">
+</svg>
+
+      </span>
+    </summary>
+    <div id="menu-drawer" class="gradient menu-drawer motion-reduce color-scheme-1">
+      <div class="menu-drawer__inner-container">
+        <div class="menu-drawer__navigation-container">
+           <nav class="custom-mobile-menu-drop-down mobile-menu" id="mobileMenu">
+    <ul class="menu-list">
+        
+            
+                <li class="menu-item has-submenu">
+                    <span class="submenu-toggle" onclick="toggleSubmenu(this)">
+                        VEHICLES
+                      <span class="arrow">
+                          <svg aria-hidden="true" focusable="false" fill="none" width="12" class="icon icon-chevron-down" viewBox="0 0 10 10">
+      <path d="m1 3 4 4 4-4" stroke="#fff" stroke-linecap="square"></path>
+    </svg>
+                        </span>
+                    </span>
+                    <ul class="submenu">
+                        
+                            <li style="padding: 6px 20px;"><a href="#">BODY TYPE</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles?&filter.p.tag=UTE">Ute</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="https://mgmotor.com.au/collections/explore-all-vehicles?&filter.p.tag=SUV">SUV</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles?filter.p.tag=Hatchback+%26+Sedan">Hatchback & Sedan</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles?&filter.p.tag=Premium">Premium</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="#">POWERTRAIN:</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles?&filter.p.tag=Petrol+%26+Diesel">Petrol & Diesel</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles?&filter.p.tag=Electric">Electric</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles?&filter.p.tag=Hybrid&sort_by=created-descending">Hybrid</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/explore-all-vehicles">VIEW ALL MODELS</a></li>
+                        
+                    </ul>
+                </li>
+            
+        
+            
+                <li class="menu-item has-submenu">
+                    <span class="submenu-toggle" onclick="toggleSubmenu(this)">
+                        EXPLORE
+                      <span class="arrow">
+                          <svg aria-hidden="true" focusable="false" fill="none" width="12" class="icon icon-chevron-down" viewBox="0 0 10 10">
+      <path d="m1 3 4 4 4-4" stroke="#fff" stroke-linecap="square"></path>
+    </svg>
+                        </span>
+                    </span>
+                    <ul class="submenu">
+                        
+                            <li style="padding: 6px 20px;"><a href="#">EXPLORE BY</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/electric">Electric</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/hybrid">Hybrid</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/petrol">Petrol & Diesel</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/collections/offer">Offers</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/ismart">iSmart</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/warranty">MG Warranty</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/find-a-dealer">Find a Dealer</a></li>
+                        
+                    </ul>
+                </li>
+            
+        
+            
+                <li class="menu-item">
+                    <a href="https://mgmotor.com.au/collections/offer">OFFERS</a>
+                </li>
+            
+        
+            
+                <li class="menu-item has-submenu">
+                    <span class="submenu-toggle" onclick="toggleSubmenu(this)">
+                        OWNERS
+                      <span class="arrow">
+                          <svg aria-hidden="true" focusable="false" fill="none" width="12" class="icon icon-chevron-down" viewBox="0 0 10 10">
+      <path d="m1 3 4 4 4-4" stroke="#fff" stroke-linecap="square"></path>
+    </svg>
+                        </span>
+                    </span>
+                    <ul class="submenu">
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/servicing">Book a Service</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/roadside-assist">Roadside Assist</a></li>
+                        
+                            <li style="padding: 6px 20px;"><a href="/pages/change-of-ownership">Change of Ownership</a></li>
+                        
+                    </ul>
+                </li>
+            
+        
+    </ul>
+      <div class="row" style="margin-top:2rem;">
+        <div class="col-10 m-auto">
+         
+
+<style>
+  summary.header__icon.header__icon--search.header__icon--summary.link.focus-inset.modal__toggle {
+    display: flex;
+    width: 100px;
+    justify-content: space-between;
+    text-decoration: none;
+    margin-right:40px
+}
+
+  .custom-mobile-search-header-book-test-drive-btn{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    text-transform: uppercase;
+    background: #fff;
+    border: 1px solid #fff;
+    border-radius: 72px;
+    width: 100%;
+    line-height: 40px;
+    text-align: center;
+}
+.header-book-test-drive-btn:hover{
+  color:#000!important;
+}
+  .custom-mobile-detail-btn{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    text-transform: uppercase;
+    background: #ffffff26;
+    border: 1px solid #fff;
+    border-radius: 72px;
+    width: 100%;
+    text-align: center;
+    margin: auto;
+  }
+   @media(max-width: 768px){
+     summary.header__icon.header__icon--search.header__icon--summary.link.focus-inset.modal__toggle{
+       display:none;
+     }
+    summary.header__icon.header__icon--search.header__icon--summary.link.focus-inset.modal__toggle.for-mobile-search{
+      display: inline-flex;
+      color:#fff;
+    }
+  }
+
+</style>
+<div class="d-none">
+                <div class="custom-main-header-location-selector" id="header-search-mobile">
+          <style>
+            .custom-state-dropdown-finance{
+    text-transform: uppercase;
+    background: #fff!important;
+    padding: 8px 30px;
+    border-radius: 72px;
+  }
+          </style>
+                                     <div class="custom_location_selecor_mg text-center">
+                      
+                                 <span class="text-white">Select Your Location:</span><select id="state-dropdowns" class="custom-state-dropdown-finance" onchange="fetchTypeDOffersByState()" style="text-transform:uppercase;">
+                    <!-- <option value="" disabled selected style="text-transfrom:capitalize;font-weight:450 !important;">Select State</option> -->
+                    <option value="ACT" selected>A C T</option>
+                    <option value="NSW">N S W</option>
+                    <option value="NT">N T</option>
+                    <option value="QLD">QLD</option>
+                    <option value="SA">S A</option>
+                    <option value="TAS">TAS</option>
+                    <option value="VIC">VIC</option>
+                    <option value="WA">W A</option>
+
+                  </select>
+
+
+                  <div id="loader-overlay">
+
+
+                    
+    <div class="loader_statecost"></div>
+</div>
+                </div>
+        </div>
+             </div>
+             <hr style="height:1px;background:#ccc;margin:2rem 0rem;">
+<details-modal class="header__search mb-3 w-100" >
+  <details class="custom-mobile-detail-btn">
+    <summary
+      class="header__icon header__icon--search header__icon--summary link focus-inset modal__toggle for-mobile-search"
+      aria-haspopup="dialog"
+      aria-label="Search"
+    >
+      <span>
+        <svg class="modal__toggle-open icon icon-search" aria-hidden="true" focusable="false">
+          <use href="#icon-search">
+        </svg>
+        <svg class="modal__toggle-close icon icon-close" aria-hidden="true" focusable="false">
+          <use href="#icon-close">
+        </svg>
+      </span>
+      <span>
+        SEARCH
+      </span>
+            
+    </summary>
+     
+    <div
+      class="search-modal modal__content gradient"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Search"
+    >
+      <div class="modal-overlay"></div>
+      <div
+        class="search-modal__content search-modal__content-top"
+        tabindex="-1"
+      ><predictive-search class="search-modal__form" data-loading-text="Loading..."><form action="/search" method="get" role="search" class="search search-modal__form">
+          <div class="field">
+            <input
+              class="search__input field__input"
+              id=""
+              type="search"
+              name="q"
+              value=""
+              placeholder="Search"role="combobox"
+                aria-expanded="false"
+                aria-owns="predictive-search-results"
+                aria-controls="predictive-search-results"
+                aria-haspopup="listbox"
+                aria-autocomplete="list"
+                autocorrect="off"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false">
+            <label class="field__label" for="">Search</label>
+            <input type="hidden" name="options[prefix]" value="last">
+            <button
+              type="reset"
+              class="reset__button field__button hidden"
+              aria-label="Clear search term"
+            >
+              <svg class="icon icon-close" aria-hidden="true" focusable="false">
+                <use xlink:href="#icon-reset">
+              </svg>
+            </button>
+            <button class="search__button field__button" aria-label="Search">
+              <svg class="icon icon-search" aria-hidden="true" focusable="false">
+                <use href="#icon-search">
+              </svg>
+            </button>
+          </div><div class="predictive-search predictive-search--header" tabindex="-1" data-predictive-search>
+
+<div class="predictive-search__loading-state">
+  <svg
+    aria-hidden="true"
+    focusable="false"
+    class="spinner"
+    viewBox="0 0 66 66"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+  </svg>
+</div>
+</div>
+
+            <span class="predictive-search-status visually-hidden" role="status" aria-hidden="true"></span></form></predictive-search><button
+          type="button"
+          class="search-modal__close-button modal__close-button link link--text focus-inset"
+          aria-label="Close"
+        >
+          <svg class="icon icon-close" aria-hidden="true" focusable="false">
+            <use href="#icon-close">
+          </svg>
+        </button>
+      </div>
+    </div>
+  </details>
+</details-modal>
+<a  class="w-100" href="/pages/book-a-test-drive">
+   <button class="custom-mobile-search-header-book-test-drive-btn"> Book a test drive</button>
+</a>
+  <style>
+.shopify-section.shopify-section-group-header-group.section-header.shopify-section-header-sticky.menu-open .header{
+  background:#000;
+}
+  .shopify-section.shopify-section-group-header-group.section-header.shopify-section-header-sticky.menu-open .header-book-test-drive-btn{
+   display:none;  
+  }
+    </style>
+
+        </div>
+      </div>       
+</nav>
+          
+<script>
+function toggleSubmenu(element) {
+    let submenu = element.nextElementSibling;
+    let arrow = element.querySelector('.arrow');
+    
+    if (submenu.classList.contains('show')) {
+        submenu.classList.remove('show');
+        arrow.style.transform = "rotate(0deg)";
+    } else {
+        submenu.classList.add('show');
+        arrow.style.transform = "rotate(180deg)";
+    }
+}
+</script>
+    
+          <div class="menu-drawer__utility-links"><a
+                href="https://mgmotor.com.au/customer_authentication/redirect?locale=en&region_country=AU"
+                class="menu-drawer__account link focus-inset h5 medium-hide large-up-hide"
+              ><svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-account"
+  fill="none"
+  viewBox="0 0 18 19"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M6 4.5a3 3 0 116 0 3 3 0 01-6 0zm3-4a4 4 0 100 8 4 4 0 000-8zm5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15zM9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35z" fill="currentColor">
+</svg>
+
+Log in</a><div class="menu-drawer__localization header-localization"><localization-form><form method="post" action="/localization" id="HeaderCountryMobileForm" accept-charset="UTF-8" class="localization-form" enctype="multipart/form-data"><input type="hidden" name="form_type" value="localization" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="_method" value="put" /><input type="hidden" name="return_to" value="/404" /><div>
+                        <h2 class="visually-hidden" id="HeaderCountryMobileLabel">
+                          Country/region
+                        </h2>
+
+<div class="disclosure">
+  <button
+    type="button"
+    class="disclosure__button localization-form__select localization-selector link link--text caption-large"
+    aria-expanded="false"
+    aria-controls="HeaderCountryMobile-country-results"
+    aria-describedby="HeaderCountryMobileLabel"
+  >
+    <span>Australia |
+      AUD
+      $</span>
+    <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+
+  </button>
+  <div class="disclosure__list-wrapper country-selector" hidden>
+    <div class="country-filter country-filter--no-padding">
+      
+      <button
+        class="country-selector__close-button button--small link"
+        type="button"
+        aria-label="Close"
+      >
+        <svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-close"
+  fill="none"
+  viewBox="0 0 18 17"
+>
+  <path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor">
+</svg>
+
+      </button>
+    </div>
+    <div id="sr-country-search-results" class="visually-hidden" aria-live="polite"></div>
+    <div
+      class="disclosure__list country-selector__list"
+      id="HeaderCountryMobile-country-results"
+    >
+      
+      <ul role="list" class="list-unstyled countries"><li class="disclosure__item" tabindex="-1">
+            <a
+              class="link link--text disclosure__link caption-large focus-inset"
+              href="#"
+              
+                aria-current="true"
+              
+              data-value="AU"
+              id="Australia"
+            >
+              <span
+                
+              ><svg
+  class="icon icon-checkmark"
+  aria-hidden="true"
+  focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 12 9"
+  fill="none"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M11.35.643a.5.5 0 01.006.707l-6.77 6.886a.5.5 0 01-.719-.006L.638 4.845a.5.5 0 11.724-.69l2.872 3.011 6.41-6.517a.5.5 0 01.707-.006h-.001z" fill="currentColor"/>
+</svg>
+</span>
+              <span class="country">Australia</span>
+              <span class="localization-form__currency motion-reduce hidden">
+                AUD
+                $</span>
+            </a>
+          </li><li class="disclosure__item" tabindex="-1">
+            <a
+              class="link link--text disclosure__link caption-large focus-inset"
+              href="#"
+              
+              data-value="NZ"
+              id="New Zealand"
+            >
+              <span
+                
+                  class="visibility-hidden"
+                
+              ><svg
+  class="icon icon-checkmark"
+  aria-hidden="true"
+  focusable="false"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 12 9"
+  fill="none"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M11.35.643a.5.5 0 01.006.707l-6.77 6.886a.5.5 0 01-.719-.006L.638 4.845a.5.5 0 11.724-.69l2.872 3.011 6.41-6.517a.5.5 0 01.707-.006h-.001z" fill="currentColor"/>
+</svg>
+</span>
+              <span class="country">New Zealand</span>
+              <span class="localization-form__currency motion-reduce hidden">
+                AUD
+                $</span>
+            </a>
+          </li></ul>
+    </div>
+  </div>
+  <div class="country-selector__overlay"></div>
+</div>
+<input type="hidden" name="country_code" value="AU">
+</div></form></localization-form>
+                
+</div><ul class="list list-social list-unstyled" role="list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+</header-drawer>
+<style>
+  #menu-drawer{
+    background:#000;
+  }
+  .custom-mobile-menu-drop-down.mobile-menu {
+    width: 100%;
+}
+.custom-mobile-menu-drop-down .menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+      margin-top: 2rem;
+}
+.custom-mobile-menu-drop-down .menu-item {
+    position: relative;
+    padding: 6px 10px;
+    border-bottom: 1px solid #000;
+}
+  .custom-mobile-menu-drop-down .menu-item a{
+    text-decoration:none;
+    color:#fff;
+    padding:0px 10px;
+  }
+.custom-mobile-menu-drop-down .has-submenu .submenu-toggle {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+  margin: 1rem 0rem;
+  color:#fff;
+}
+  
+.custom-mobile-menu-drop-down .submenu {
+    list-style: none;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+.custom-mobile-menu-drop-down .submenu.show {
+    max-height: 350px; /* Adjust as needed */
+}
+.custom-mobile-menu-drop-down .arrow {
+    transition: transform 0.3s ease;
+}
+.custom-mobile-menu-drop-down .show .arrow {
+    transform: rotate(180deg);
+}
+  .menu-drawer__utility-links:has(.menu-drawer__localization) .menu-drawer__account{
+    color: #fff;
+  }
+  .menu-drawer__localization .localization-form:only-child .localization-form__select{
+    color: #fff;
+  }
+</style><a href="/" class="header__heading-link link link--text focus-inset"><div class="header__heading-logo-wrapper">
+                
+                <img src="//mgmotor.com.au/cdn/shop/files/Vector_Smart_Object.png?v=1730718098&amp;width=600" alt="MG Australia" srcset="//mgmotor.com.au/cdn/shop/files/Vector_Smart_Object.png?v=1730718098&amp;width=40 40w, //mgmotor.com.au/cdn/shop/files/Vector_Smart_Object.png?v=1730718098&amp;width=60 60w, //mgmotor.com.au/cdn/shop/files/Vector_Smart_Object.png?v=1730718098&amp;width=80 80w" width="40" height="40.0" loading="eager" class="header__heading-logo motion-reduce" sizes="(max-width: 80px) 50vw, 40px">
+              </div></a>
+     
+     
+
+<nav class="header__inline-menu">
+  <ul class="list-menu list-menu--inline" role="list"><li><header-menu>
+            <details id="Details-HeaderMenu-1" class="mega-menu">
+              <summary
+                id="HeaderMenu-vehicles"
+                class="header__menu-item list-menu__item link focus-inset"
+              >
+                <span
+                >VEHICLES</span>
+                <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+
+              </summary>
+              <div
+                id="MegaMenu-Content-1"
+                class="mega-menu__content color-scheme-1 gradient motion-reduce global-settings-popup"
+                tabindex="-1"
+              >
+                <ul
+                  class="mega-menu__list container-fluid px-5 "
+                  role="list"
+                ><li style="width:14%;">
+                      <a
+                        id="HeaderMenu-vehicles-body-type"
+                        href="#"
+                        class="mega-menu__link mega-menu__link--level-2 link"
+                        
+                      >
+                        BODY TYPE:
+                      </a><ul class="list-unstyled" role="list"><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-ute"
+                                href="/collections/explore-all-vehicles?&filter.p.tag=UTE"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Ute
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-suv"
+                                href="https://mgmotor.com.au/collections/explore-all-vehicles?&filter.p.tag=SUV"
+                                class="mega-menu__link link"
+                                
+                              >
+                                SUV
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-hatchback-sedan"
+                                href="/collections/explore-all-vehicles?filter.p.tag=Hatchback+%26+Sedan"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Hatchback &amp; Sedan
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-premium"
+                                href="/collections/explore-all-vehicles?&filter.p.tag=Premium"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Premium
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-powertrain"
+                                href="#"
+                                class="mega-menu__link link"
+                                
+                              >
+                                POWERTRAIN:
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-petrol-diesel"
+                                href="/collections/explore-all-vehicles?&filter.p.tag=Petrol+%26+Diesel"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Petrol &amp; Diesel
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-electric"
+                                href="/collections/explore-all-vehicles?&filter.p.tag=Electric"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Electric
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-hybrid"
+                                href="/collections/explore-all-vehicles?&filter.p.tag=Hybrid&sort_by=created-descending"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Hybrid
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-vehicles-body-type-view-all-models"
+                                href="/collections/explore-all-vehicles"
+                                class="mega-menu__link link"
+                                
+                              >
+                                VIEW ALL MODELS
+                              </a>
+                            </li></ul></li><!-- collection -->
+
+  <div class="mg-custom-mega-menu-collection-products">
+    <div class="mg-mega-menu-grid">
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://shop.mgmotor.com.au/mgu9" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img src="//mgmotor.com.au/cdn/shop/files/U9_Retouched_900x506_1_150x150.png?v=1744786776" alt="MGU9">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MGU9</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/hs-hybrid-range" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/HS_Vibe_Grey.png?v=1757585942&width=150" 
+                    alt="MG HS">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG HS</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #007bff;">
+                    <p>Petrol & Hybrid</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg-zs" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/3._ZS_HYBRID_-_Component_17_-_Carousel_2_97f09f50-538e-4fc3-89a6-785271472108.png?v=1757586453&width=150" 
+                    alt="MG ZS">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG ZS</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #007bff;">
+                    <p>Petrol & Hybrid</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mgqs" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/QS_Essence_Grey.png?v=1757585522&width=150" 
+                    alt="MG QS">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG QS</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #000000;">
+                    <p>7-SEATER SUV</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg-s5-ev" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/S5EV_Excite_Grey_aa497694-0337-46c6-9e52-42e9edb994c3.png?v=1757585604&width=150" 
+                    alt="MGS5 EV">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MGS5 EV</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://shop.mgmotor.com.au/mgs6-ev" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/Gemini_Generated_Image_9mztt39mztt39mzt_1.png?v=1776584849&width=150" 
+                    alt="MGS6 EV">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MGS6 EV</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #007bff;">
+                    <p>COMING SOON</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg3/" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/MG3_Excite_Blue_bdda382e-fa17-4021-bcdb-3da0fc8d076d.png?v=1757586631&width=150" 
+                    alt="MG3">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG3</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #007bff;">
+                    <p>Petrol & Hybrid</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg4-ev-urban" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/MG4_Urban_-_Compressed_905x506_Deep_Etched_af07f236-998a-424c-a3cd-e0f8323d48cf.png?v=1775786740&width=150" 
+                    alt="MG4 EV Urban">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG4 EV Urban</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #007bff;">
+                    <p>ALL NEW</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg4" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/ESSENCE64_Red_w__Shadow_905x506_39f84ea5-829c-4cf8-84bf-c9fe088ea83f.png?v=1775720119&width=150" 
+                    alt="MG4 EV">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG4 EV</h3>
+                
+                  <div class="coming-soon-text d-flex align-items-center gap-2 justify-content-center m-0" style="background-color: #007bff;">
+                    <p>ALL NEW</p>
+                  </div>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg5" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/MG5_Vibe_Yellow.png?v=1757586370&width=150" 
+                    alt="MG5">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG5</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/mg7" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img src="//mgmotor.com.au/cdn/shop/files/MG7_Green_30914107-b5b4-4d5e-a8c5-741f205947db_150x150.png?v=1765177371" alt="MG7">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>MG7</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://shop.mgmotor.com.au/im5" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img src="//mgmotor.com.au/cdn/shop/files/MEGA_MENU_-_IM5_150x150.png?v=1758526870" alt="IM5">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>IM5</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://shop.mgmotor.com.au/im6" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img src="//mgmotor.com.au/cdn/shop/files/MEGA_MENU_-_IM6_150x150.png?v=1743387086" alt="IM6">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>IM6</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+        <div class="mg-mega-menu-product-item">
+          <a href="https://mgmotor.com.au/pages/cyberster" style="position:relative">
+            <div class="d-flex align-items-center">
+              <div style="width:50%;">
+                
+                  <img 
+                    src="//mgmotor.com.au/cdn/shop/files/MG_Cyberster_RWD_Red.png?v=1745466804&width=150" 
+                    alt="Cyberster">
+                
+              </div>
+              <div style="width:40%;margin-left:auto;text-align:left;">
+                <h3>Cyberster</h3>
+                
+                <hr>
+              </div>
+            </div>
+          </a>
+        </div>
+      
+    </div>
+  </div>
+
+
+
+                   <!-- endcollection-->
+                                   
+                                 
+                                  
+                                  
+</ul>
+              </div>
+            </details>
+          </header-menu></li><li><header-menu>
+            <details id="Details-HeaderMenu-2" class="mega-menu">
+              <summary
+                id="HeaderMenu-explore"
+                class="header__menu-item list-menu__item link focus-inset"
+              >
+                <span
+                >EXPLORE</span>
+                <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+
+              </summary>
+              <div
+                id="MegaMenu-Content-2"
+                class="mega-menu__content color-scheme-1 gradient motion-reduce global-settings-popup"
+                tabindex="-1"
+              >
+                <ul
+                  class="mega-menu__list container-fluid px-5 "
+                  role="list"
+                ><li style="width:14%;">
+                      <a
+                        id="HeaderMenu-explore-explore-by"
+                        href="#"
+                        class="mega-menu__link mega-menu__link--level-2 link"
+                        
+                      >
+                        EXPLORE BY
+                      </a><ul class="list-unstyled" role="list"><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-electric"
+                                href="/pages/electric"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Electric
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-hybrid"
+                                href="/pages/hybrid"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Hybrid
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-petrol-diesel"
+                                href="/pages/petrol"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Petrol &amp; Diesel
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-offers"
+                                href="/collections/offer"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Offers
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-ismart"
+                                href="/pages/ismart"
+                                class="mega-menu__link link"
+                                
+                              >
+                                iSmart
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-mg-warranty"
+                                href="/pages/warranty"
+                                class="mega-menu__link link"
+                                
+                              >
+                                MG Warranty
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-explore-explore-by-find-a-dealer"
+                                href="/pages/find-a-dealer"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Find a Dealer
+                              </a>
+                            </li></ul></li><!-- collection -->
+
+
+
+                   <!-- endcollection-->
+                                   
+                                 
+                                  <li class="mega_menu_img" style="width:28%;">
+                                    <a class="mega-menu__link custom-position-for-mega-text" href="/pages/electric">
+                                      <div>
+                                      <img src="//mgmotor.com.au/cdn/shop/files/Card.png?v=1741128117&amp;width=1000" alt="" srcset="//mgmotor.com.au/cdn/shop/files/Card.png?v=1741128117&amp;width=352 352w, //mgmotor.com.au/cdn/shop/files/Card.png?v=1741128117&amp;width=832 832w, //mgmotor.com.au/cdn/shop/files/Card.png?v=1741128117&amp;width=1000 1000w" width="1000" height="1499"> 
+                                      </div>
+                                      <div class="custom-menga-menu-desp custom-absolute-for-mega-text" style=" background: #ffffff;opacity:0.9;">
+                                      <h2 style="color:#121212">Electric</h2>
+                                      <div style="color:#121212; text-align:left;">
+                                        <p><p>An Electric Vehicle for Everyone.</p></p>
+                                        </div>
+                                      </div>
+                                      </a>
+                                  </li> 
+                                   
+                                  
+                                   <li class="mega_menu_img" style="width:28%;">
+                                    <a class="mega-menu__link custom-position-for-mega-text" href="/pages/hybrid">
+                                      <div>
+                                      <img src="//mgmotor.com.au/cdn/shop/files/Card_e4843e46-3b3c-4a12-8ee3-44d7d4d0130e.png?v=1741128126&amp;width=1000" alt="" srcset="//mgmotor.com.au/cdn/shop/files/Card_e4843e46-3b3c-4a12-8ee3-44d7d4d0130e.png?v=1741128126&amp;width=352 352w, //mgmotor.com.au/cdn/shop/files/Card_e4843e46-3b3c-4a12-8ee3-44d7d4d0130e.png?v=1741128126&amp;width=832 832w, //mgmotor.com.au/cdn/shop/files/Card_e4843e46-3b3c-4a12-8ee3-44d7d4d0130e.png?v=1741128126&amp;width=1000 1000w" width="1000" height="1494"> 
+                                      </div>
+                                      <div class="custom-menga-menu-desp custom-absolute-for-mega-text" style="background: #ffffff;opacity:0.9;">
+                                      <h2 style="color:#121212">MG Hybrid Range</h2>
+                                      <div style="color:#121212;text-align:left;">
+                                        <p><p>Rethink Hybrid. We Did.</p></p>
+                                      </div>
+                                      </div>
+                                    </a>
+                                  </li> 
+                                    
+                                  
+                                   <li class="mega_menu_img" style="width:28%;">
+                                    <a class="mega-menu__link custom-position-for-mega-text" href="/pages/petrol">
+                                      <div>
+                                      <img src="//mgmotor.com.au/cdn/shop/files/Card_4520d05c-8f1a-40d5-a991-136b102ea19d.png?v=1741128135&amp;width=1000" alt="" srcset="//mgmotor.com.au/cdn/shop/files/Card_4520d05c-8f1a-40d5-a991-136b102ea19d.png?v=1741128135&amp;width=352 352w, //mgmotor.com.au/cdn/shop/files/Card_4520d05c-8f1a-40d5-a991-136b102ea19d.png?v=1741128135&amp;width=832 832w, //mgmotor.com.au/cdn/shop/files/Card_4520d05c-8f1a-40d5-a991-136b102ea19d.png?v=1741128135&amp;width=1000 1000w" width="1000" height="1499"> 
+                                      </div>
+                                      <div class="custom-menga-menu-desp custom-absolute-for-mega-text" style="background: #ffffff;opacity:0.9;">
+                                      <h2 style="color:#121212">Petrol & Diesel</h2>
+                                      <div style="color:#121212;text-align:left;">
+                                        <p><p>Proven Performance, Everyday Confidence.</p></p>
+                                        </div>
+                                      </div>
+                                    </a>
+                                  </li> 
+                                    
+</ul>
+              </div>
+            </details>
+          </header-menu></li><li><a
+            id="HeaderMenu-offers"
+            href="/collections/offer"
+            class="header__menu-item list-menu__item link link--text focus-inset"
+            
+          >
+            <span
+            >OFFERS</span>
+          </a></li><li><header-menu>
+            <details id="Details-HeaderMenu-4" class="mega-menu">
+              <summary
+                id="HeaderMenu-owners"
+                class="header__menu-item list-menu__item link focus-inset"
+              >
+                <span
+                >OWNERS</span>
+                <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+
+              </summary>
+              <div
+                id="MegaMenu-Content-4"
+                class="mega-menu__content color-scheme-1 gradient motion-reduce global-settings-popup"
+                tabindex="-1"
+              >
+                <ul
+                  class="mega-menu__list container-fluid px-5 "
+                  role="list"
+                ><li style="width:14%;">
+                      <a
+                        id="HeaderMenu-owners-owners"
+                        href="#"
+                        class="mega-menu__link mega-menu__link--level-2 link"
+                        
+                      >
+                        OWNERS
+                      </a><ul class="list-unstyled" role="list"><li>
+                              <a
+                                id="HeaderMenu-owners-owners-book-a-service"
+                                href="/pages/servicing"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Book a Service
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-owners-owners-roadside-assist"
+                                href="/pages/roadside-assist"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Roadside Assist
+                              </a>
+                            </li><li>
+                              <a
+                                id="HeaderMenu-owners-owners-change-of-ownership"
+                                href="/pages/change-of-ownership"
+                                class="mega-menu__link link"
+                                
+                              >
+                                Change of Ownership
+                              </a>
+                            </li></ul></li><!-- collection -->
+
+
+
+                   <!-- endcollection-->
+                                   
+                                 
+                                  <li class="mega_menu_img" style="width:55%;">
+                                    <a class="mega-menu__link custom-position-for-mega-text" href="/pages/warranty">
+                                      <div>
+                                      <img src="//mgmotor.com.au/cdn/shop/files/Mega_Menu_-_Owners_Tab_-_Warranty_Image_2_1.jpg?v=1743412511&amp;width=1000" alt="" srcset="//mgmotor.com.au/cdn/shop/files/Mega_Menu_-_Owners_Tab_-_Warranty_Image_2_1.jpg?v=1743412511&amp;width=352 352w, //mgmotor.com.au/cdn/shop/files/Mega_Menu_-_Owners_Tab_-_Warranty_Image_2_1.jpg?v=1743412511&amp;width=832 832w, //mgmotor.com.au/cdn/shop/files/Mega_Menu_-_Owners_Tab_-_Warranty_Image_2_1.jpg?v=1743412511&amp;width=1000 1000w" width="1000" height="667"> 
+                                      </div>
+                                      <div class="custom-menga-menu-desp custom-absolute-for-mega-text" style=" background: #ffffff;opacity:0.9;">
+                                      <h2 style="color:#000000">MG WARRANTY</h2>
+                                      <div style="color:#000000; text-align:left;">
+                                        <p><p>DRIVE WITH PEACE OF MIND</p></p>
+                                        </div>
+                                      </div>
+                                      </a>
+                                  </li> 
+                                   
+                                  
+                                   <li class="mega_menu_img" style="width:30%;">
+                                    <a class="mega-menu__link custom-position-for-mega-text" href="/pages/servicing">
+                                      <div>
+                                      <img src="//mgmotor.com.au/cdn/shop/files/Card_849c697c-5688-46e4-8f61-04559841eed7.png?v=1741128421&amp;width=1000" alt="" srcset="//mgmotor.com.au/cdn/shop/files/Card_849c697c-5688-46e4-8f61-04559841eed7.png?v=1741128421&amp;width=352 352w, //mgmotor.com.au/cdn/shop/files/Card_849c697c-5688-46e4-8f61-04559841eed7.png?v=1741128421&amp;width=832 832w, //mgmotor.com.au/cdn/shop/files/Card_849c697c-5688-46e4-8f61-04559841eed7.png?v=1741128421&amp;width=1000 1000w" width="1000" height="1494"> 
+                                      </div>
+                                      <div class="custom-menga-menu-desp custom-absolute-for-mega-text" style="background: #ffffff;opacity:0.9;">
+                                      <h2 style="color:#000000">BOOK A SERVICE</h2>
+                                      <div style="color:#000000;text-align:left;">
+                                        <p><p>MG PRECISE PRICE SERVICING</p></p>
+                                      </div>
+                                      </div>
+                                    </a>
+                                  </li> 
+                                    
+                                  
+</ul>
+              </div>
+            </details>
+          </header-menu></li></ul>
+</nav>
+
+      
+   
+<div class="header__icons">
+      <div class="desktop-localization-wrapper" style="display:flex;align-items:center;margin-right:2rem;">
+      <div class="custom-main-header-location-selector d-none d-md-block" id="locationSelector_desktopView">
+          <style>
+            .custom-state-dropdown-finance{
+    text-transform: uppercase;
+    background: #fff;
+    padding: 8px 30px;
+    border-radius: 72px;
+  }
+          </style>
+
+        </div>
+</div>
+      
+
+<style>
+  summary.header__icon.header__icon--search.header__icon--summary.link.focus-inset.modal__toggle {
+    display: flex;
+    width: 100px;
+    justify-content: space-between;
+    text-decoration: none;
+    margin-right:40px
+}
+
+  .header-book-test-drive-btn{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    text-transform: uppercase;
+    background: #fff;
+    border: 1px solid #fff;
+    border-radius: 72px;
+    width: 204px;
+    line-height: 40px;
+    text-align: center;
+    height: 40px;
+}
+.header-book-test-drive-btn:hover{
+  color:#000!important;
+}
+   @media(max-width: 768px){
+    summary.header__icon.header__icon--search.header__icon--summary.link.focus-inset.modal__toggle{
+      display: none;
+    }
+      .header__icons{
+      align-items: center!important;
+    }
+    .d-md-none.d-block header-drawer{
+      margin-left: 0px!important;
+    }
+  }
+</style>
+
+<details-modal class="header__search" >
+  <details>
+    <summary
+      class="header__icon header__icon--search header__icon--summary link focus-inset modal__toggle"
+      aria-haspopup="dialog"
+      aria-label="Search"
+    >
+      <span>
+        <svg class="modal__toggle-open icon icon-search" aria-hidden="true" focusable="false">
+          <use href="#icon-search">
+        </svg>
+        <svg class="modal__toggle-close icon icon-close" aria-hidden="true" focusable="false">
+          <use href="#icon-close">
+        </svg>
+      </span>
+      <span>
+        SEARCH
+      </span>
+            
+    </summary>
+     
+    <div
+      class="search-modal modal__content gradient"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Search"
+    >
+      <div class="modal-overlay"></div>
+      <div
+        class="search-modal__content search-modal__content-top"
+        tabindex="-1"
+      ><predictive-search class="search-modal__form" data-loading-text="Loading..."><form action="/search" method="get" role="search" class="search search-modal__form">
+          <div class="field">
+            <input
+              class="search__input field__input"
+              id="Search-In-Modal"
+              type="search"
+              name="q"
+              value=""
+              placeholder="Search"role="combobox"
+                aria-expanded="false"
+                aria-owns="predictive-search-results"
+                aria-controls="predictive-search-results"
+                aria-haspopup="listbox"
+                aria-autocomplete="list"
+                autocorrect="off"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false">
+            <label class="field__label" for="Search-In-Modal">Search</label>
+            <input type="hidden" name="options[prefix]" value="last">
+            <button
+              type="reset"
+              class="reset__button field__button hidden"
+              aria-label="Clear search term"
+            >
+              <svg class="icon icon-close" aria-hidden="true" focusable="false">
+                <use xlink:href="#icon-reset">
+              </svg>
+            </button>
+            <button class="search__button field__button" aria-label="Search">
+              <svg class="icon icon-search" aria-hidden="true" focusable="false">
+                <use href="#icon-search">
+              </svg>
+            </button>
+          </div><div class="predictive-search predictive-search--header" tabindex="-1" data-predictive-search>
+
+<div class="predictive-search__loading-state">
+  <svg
+    aria-hidden="true"
+    focusable="false"
+    class="spinner"
+    viewBox="0 0 66 66"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+  </svg>
+</div>
+</div>
+
+            <span class="predictive-search-status visually-hidden" role="status" aria-hidden="true"></span></form></predictive-search><button
+          type="button"
+          class="search-modal__close-button modal__close-button link link--text focus-inset"
+          aria-label="Close"
+        >
+          <svg class="icon icon-close" aria-hidden="true" focusable="false">
+            <use href="#icon-close">
+          </svg>
+        </button>
+      </div>
+    </div>
+  </details>
+</details-modal>
+     
+ 
+                    
+<a  class="header-book-test-drive-btn" href="/pages/book-a-test-drive">
+    Book a test drive
+</a>
+
+
+
+     
+
+
+    </div>
+  </header>
+</sticky-header>
+
+<script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "Organization",
+    "name": "MG Australia",
+    
+      "logo": "https:\/\/mgmotor.com.au\/cdn\/shop\/files\/Vector_Smart_Object.png?v=1730718098\u0026width=500",
+    
+    "sameAs": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "url": "https:\/\/mgmotor.com.au"
+  }
+</script>
+<script>
+  // Wait for the DOM to load
+  document.addEventListener('DOMContentLoaded', () => {
+    // Get the header element
+    const header = document.querySelector('.header-wrapper.color-scheme-4.gradient.header-wrapper--border-bottom');
+
+    if (header) {
+      // Add the scroll event listener
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 140) { // Add class after scrolling 140px or more
+          header.classList.add('headder_scroll_active');
+        } else {
+          header.classList.remove('headder_scroll_active');
+        }
+      });
+    }
+  });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  let menuItem = document.querySelector('#HeaderMenu-vehicles-body-type-powertrain.mega-menu__link');
+    if (menuItem) {
+        let textContent = menuItem.textContent;
+        let parent = menuItem.parentElement;
+        let newElement = document.createElement("span");
+        newElement.textContent = textContent;
+        newElement.className = "mega-menu__link";
+        newElement.style.fontWeight = "bold";
+        newElement.style.textDecoration = "none";
+        newElement.style.cursor = "pointer"; // Optional
+
+        // Prevent underline on hover using JS
+        newElement.addEventListener("mouseenter", function () {
+            newElement.style.textDecoration = "none";
+        });
+        newElement.addEventListener("mouseleave", function () {
+            newElement.style.textDecoration = "none";
+        });
+
+        parent.replaceChild(newElement, menuItem);
+    }
+  let menuItemBody = document.querySelector('#HeaderMenu-vehicles-body-type.mega-menu__link');
+    if (menuItemBody) {
+        let textContent = menuItemBody.textContent;
+        let parent = menuItemBody.parentElement;
+        let newElement = document.createElement("span");
+        newElement.textContent = textContent;
+        newElement.className = "mega-menu__link";
+        newElement.style.fontWeight = "bold";
+        newElement.style.textDecoration = "none";
+        newElement.style.cursor = "pointer"; // Optional
+
+        // Prevent underline on hover using JS
+        newElement.addEventListener("mouseenter", function () {
+            newElement.style.textDecoration = "none";
+        });
+        newElement.addEventListener("mouseleave", function () {
+            newElement.style.textDecoration = "none";
+        });
+
+        parent.replaceChild(newElement, menuItemBody);
+    }
+    let menuItemOwners = document.querySelector('#HeaderMenu-owners-owners.mega-menu__link');
+if (menuItemOwners) {
+    let textContent = menuItemOwners.textContent;
+    let parent = menuItemOwners.parentElement;
+    let newElement = document.createElement("span");
+    newElement.textContent = textContent;
+    newElement.className = "mega-menu__link";
+    newElement.style.fontWeight = "bold";
+    newElement.style.textDecoration = "none"; // Set default
+    newElement.style.cursor = "pointer"; // Optional: keep pointer style
+
+    // Add hover effect using event listeners
+    newElement.addEventListener("mouseenter", function () {
+        newElement.style.textDecoration = "none";
+    });
+    newElement.addEventListener("mouseleave", function () {
+        newElement.style.textDecoration = "none";
+    });
+
+    parent.replaceChild(newElement, menuItemOwners);
+}
+     let menuItemExlore = document.querySelector('#HeaderMenu-explore-explore-by.mega-menu__link');
+if (menuItemExlore) {
+    let textContent = menuItemExlore.textContent;
+    let parent = menuItemExlore.parentElement;
+    let newElement = document.createElement("span");
+    newElement.textContent = textContent;
+    newElement.className = "mega-menu__link";
+    newElement.style.fontWeight = "bold";
+    newElement.style.textDecoration = "none"; // Set default
+    newElement.style.cursor = "pointer"; // Optional: keep pointer style
+
+    // Add hover effect using event listeners
+    newElement.addEventListener("mouseenter", function () {
+        newElement.style.textDecoration = "none";
+    });
+    newElement.addEventListener("mouseleave", function () {
+        newElement.style.textDecoration = "none";
+    });
+
+    parent.replaceChild(newElement, menuItemExlore);
+}
+// Now repeat for offers
+let menuItemOffers = document.querySelector('#HeaderMenu-offers-offers.mega-menu__link');
+if (menuItemOffers) {
+    let textContent = menuItemOffers.textContent;
+    let parent = menuItemOffers.parentElement;
+    let newElement = document.createElement("span");
+    newElement.textContent = textContent;
+    newElement.className = "mega-menu__link";
+    newElement.style.fontWeight = "bold";
+    newElement.style.textDecoration = "none";
+    newElement.style.cursor = "pointer";
+
+    newElement.addEventListener("mouseenter", function () {
+        newElement.style.textDecoration = "none";
+    });
+    newElement.addEventListener("mouseleave", function () {
+        newElement.style.textDecoration = "none";
+    });
+
+    parent.replaceChild(newElement, menuItemOffers);
+}
+});
+</script>
+</div>
+<!-- END sections: header-group -->
+
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      <section id="shopify-section-template--16087418634315__rich_text_qC4pcM" class="shopify-section section"><link href="//mgmotor.com.au/cdn/shop/t/13/assets/section-rich-text.css?v=97892451969442830131740470109" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>.section-template--16087418634315__rich_text_qC4pcM-padding {
+    padding-top: 30px;
+    padding-bottom: 39px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-template--16087418634315__rich_text_qC4pcM-padding {
+      padding-top: 40px;
+      padding-bottom: 52px;
+    }
+  }</style><div class="isolate">
+  <div class="rich-text content-container color-scheme-1 gradient rich-text--full-width content-container--full-width section-template--16087418634315__rich_text_qC4pcM-padding">
+    <div class="rich-text__wrapper rich-text__wrapper--center container-fluid px-5">
+      <div class="rich-text__blocks center"><h2
+                class="rich-text__heading rte inline-richtext h1 scroll-trigger animate--slide-in"
+                
+                
+                  data-cascade
+                  style="--animation-order: 1;"
+                
+              >
+                404
+              </h2><div
+                class="rich-text__text rte scroll-trigger animate--slide-in"
+                
+                
+                  data-cascade
+                  style="--animation-order: 2;"
+                
+              >
+                <h1>Page not found</h1>
+              </div><div
+                class="rich-text__buttons rich-text__buttons--multiple scroll-trigger animate--slide-in"
+                
+                
+                  data-cascade
+                  style="--animation-order: 3;"
+                
+              ><a
+    
+      href="/collections/explore-all-vehicles"
+    
+    class="button button--secondary"
+  >EXPLORE All MODELS</a><a
+                    
+                      href="https://newsite.mgmotor.com.au/"
+                    
+                    class="button button--primary"
+                  >GO TO HOME</a></div></div>
+    </div>
+  </div>
+</div>
+
+
+</section>
+    </main>
+
+    <!-- BEGIN sections: footer-group -->
+<div id="shopify-section-sections--16087410180171__footer" class="shopify-section shopify-section-group-footer-group"><style>
+  .term_use_privacy a {
+    color: white;
+    font-size: 10px;
+    font-weight: 400;
+    text-decoration: none;
+    text-transform:uppercase;
+    margin-right:2rem;
+  }
+  .custom-foorter-capyright{
+    border-top:1px solid #fff;
+    padding-bottom:3rem;
+  }
+  .footer_link_menus p {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .footer_link_menus a {
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none;
+  }
+  .caption-footer-copyright{
+    color:#fff;
+    gap:2rem;
+  }
+  .caption-footer-copyright p{
+    font-size:14px;
+    margin:0px;
+  }
+  .custom-footer-mg-new-v2{
+    padding:7rem 0rem 4rem 0rem;
+  }
+  .footer-for-mobile-version-mg{
+    display:none;
+  }
+
+.custom_location_selecor_mg{
+  position: relative;
+    left: 80px;
+    top: 50px;
+}
+
+
+
+  @media(max-width: 990px){
+    .footer-for-mobile-version-mg{
+    display:block;
+  }
+    .footer-for-destop-version-mg{
+      display:none!important;
+    }
+  }
+</style>       
+<div style="background: black;">
+  <div class="container-fluid px-5 footer-for-destop-version-mg">
+    
+    <p class="cookies_disabled" style="color:white;"></p>
+    <div class="row custom-footer-mg-new-v2">
+      <div class="col-md-2 mb-4 mb-md-0">
+        
+         
+              
+
+         <div class="custom_location_selecor_mg">
+                        <select id="state-dropdown" class="custom-state-dropdown-finance" onchange="fetchShopifyData()" style="text-transform:uppercase;">
+                    <!-- <option value="" disabled selected style="text-transfrom:capitalize;font-weight:450 !important;">Select State</option> -->
+                    <option value="ACT" selected>ACT</option>
+                    <option value="NSW">NSW</option>
+                    <option value="NT">NT</option>
+                    <option value="QLD">QLD</option>
+                    <option value="SA">SA</option>
+                    <option value="TAS">TAS</option>
+                    <option value="VIC">VIC</option>
+                    <option value="WA">WA</option>
+
+                  </select>
+
+
+                  <div id="loader-overlay">
+
+
+                    
+    <div class="loader_statecost"></div>
+</div>
+                </div> 
+                
+
+        <a href="https://mgmotor.com.au/">
+        <img src="//mgmotor.com.au/cdn/shop/files/Group_8_250x_1_250x.png?v=1727086494" alt="Logo" class="img-fluid">
+     </a> 
+    
+     
+    
+    </div>
+
+      
+        
+          <div class="col-md-2 mb-4 mb-md-0 footer_link_menus">
+            <p>VEHICLES</p>
+            <div>
+              
+             <div class="py-2">
+                <a href="/collections/explore-all-vehicles?filter.p.tag=Hatchback+%26+Sedan">Hatches</a></div>
+              
+             <div class="py-2">
+                <a href="/collections/explore-all-vehicles?filter.p.tag=Hatchback+%26+Sedan">Sedans</a></div>
+              
+             <div class="py-2">
+                <a href="/collections/explore-all-vehicles?&filter.p.tag=SUV">SUVs</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/cyberster">Performance</a></div>
+              
+             <div class="py-2">
+                <a href="/collections/explore-all-vehicles">View All Models</a></div>
+              
+            </div>
+          </div>
+
+        
+      
+        
+          <div class="col-md-2 mb-4 mb-md-0 footer_link_menus">
+            <p>EXPLORE</p>
+            <div>
+              
+             <div class="py-2">
+                <a href="/pages/hybrid">MG Hybrid Range</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/electric">Electric</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/petrol">Petrol & Diesel</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/ismart">iSmart Technology</a></div>
+              
+             <div class="py-2">
+                <a href="/collections/explore-all-vehicles">Configure Your MG</a></div>
+              
+            </div>
+          </div>
+
+        
+      
+        
+          <div class="col-md-2 mb-4 mb-md-0 footer_link_menus">
+            <p>BUYING</p>
+            <div>
+              
+             <div class="py-2">
+                <a href="/collections/offer">Latest Offers</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/find-a-dealer">Dealer Locator</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/warranty">MG Warranty</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/book-a-test-drive">Book a Test Drive</a></div>
+              
+            </div>
+          </div>
+
+        
+      
+        
+          <div class="col-md-2 mb-4 mb-md-0 footer_link_menus">
+            <p>OWNERS</p>
+            <div>
+              
+             <div class="py-2">
+                <a href="/pages/servicing">Book a Service</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/roadside-assist">Roadside Assist</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/change-of-ownership">Change Of Ownership</a></div>
+              
+            </div>
+          </div>
+
+        
+      
+        
+          <div class="col-md-2 mb-4 mb-md-0 footer_link_menus">
+            <p>ABOUT</p>
+            <div>
+              
+             <div class="py-2">
+                <a href="/pages/faq">FAQs</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/contact_us">Contact Us</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/whistleblower">Whistleblower Statement</a></div>
+              
+             <div class="py-2">
+                <a href="/pages/modern-slavery">Modern Slavery Statement</a></div>
+              
+            </div>
+          </div>
+
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    </div>
+   <div class="custom-foorter-capyright d-flex justify-content-between">
+    <div class="caption-footer-copyright d-flex align-items-center">
+      <p><span>&copy; 2026</span> MG Motor Australia. All rights reserved</p>
+       <div class="term_use_privacy">
+          <a href="/pages/terms-of-use">Terms of Use</a>
+          <a href="/pages/privacy-policy">Privacy Policy</a>
+         <a href=""></a>
+         <a href="">Cookies Setting</a>
+        </div>
+    </div>
+    <div class="my-4">
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              <a href="https://www.facebook.com/au.mgmotor/" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/Facebook_100x.png?v=1742541698" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://www.instagram.com/mg_motor_aus/" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/Instagram_100x.png?v=1742541607" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://www.tiktok.com/@mg_motor_aus" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/svgviewer-output_10_100x.svg?v=1742541998" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://au.linkedin.com/company/mgmotoraustralia" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/LinkedIn_100x.png?v=1742541567" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://www.youtube.com/channel/UCYGNfV4OW_m_Cg0U-p3__Gw" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/Youtube_100x.png?v=1742541791" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+        </div>
+  </div>
+  </div>
+  <div class="container-fluid p-5 footer-for-mobile-version-mg">
+   <div class="row py-5">
+    <div class="col-4 mb-4 mb-md-0">
+        <img src="//mgmotor.com.au/cdn/shop/files/Group_8_250x_1_250x.png?v=1727086494" alt="Logo" class="img-fluid">
+      </div>
+        <div class="d-md-none d-block custom-icon-location-footer col-2" id="select-state-mobile-popup">
+                        
+<!-- License: CC Attribution. Made by gonzodesign: https://www.gonzodesign.nl/gonzocons/ -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+	 viewBox="0 0 40 40" enable-background="new 0 0 40 40" xml:space="preserve" class="icon-location">
+<g>
+	<path fill="currentColor" d="M20.01,36.5c-0.277,0-0.537-0.137-0.693-0.368L9.468,21.529c-1.171-1.861-1.79-3.993-1.79-6.162
+		C7.678,8.824,13.206,3.5,20,3.5c6.795,0,12.322,5.324,12.322,11.867c0,2.164-0.612,4.284-1.77,6.129l-9.851,14.636
+		C20.547,36.363,20.287,36.5,20.01,36.5L20.01,36.5z M20,5.17c-5.873,0-10.652,4.574-10.652,10.197c0,1.854,0.525,3.669,1.52,5.251
+		l9.14,13.55l9.146-13.581c0.981-1.566,1.499-3.371,1.499-5.22C30.652,9.744,25.873,5.17,20,5.17L20,5.17z"/>
+	<path fill="currentColor" d="M20,20.857c-3.159,0-5.728-2.482-5.728-5.535c0-3.051,2.569-5.534,5.728-5.534s5.729,2.483,5.729,5.534
+		C25.729,18.375,23.158,20.857,20,20.857L20,20.857z M20,11.458c-2.237,0-4.057,1.734-4.057,3.864c0,2.13,1.82,3.865,4.057,3.865
+		s4.058-1.734,4.058-3.865C24.058,13.192,22.236,11.458,20,11.458L20,11.458z"/>
+</g>
+<path fill="currentColor" display="none" d="M36.705,34.289L26.059,23.615c3.918-4.69,3.688-11.708-0.707-16.114C23.1,5.243,20.104,4,16.919,4
+	S10.74,5.243,8.488,7.501c-4.647,4.66-4.647,12.241,0,16.899c2.253,2.257,5.248,3.5,8.431,3.5c2.866,0,5.573-1.015,7.728-2.86
+	l10.639,10.665C35.479,35.902,35.738,36,35.994,36s0.514-0.098,0.709-0.293C37.096,35.316,37.097,34.68,36.705,34.289z
+	 M9.766,23.126c-3.945-3.958-3.945-10.395,0-14.351c1.912-1.914,4.452-2.97,7.153-2.97s5.243,1.056,7.153,2.97
+	c3.946,3.956,3.946,10.394,0,14.351c-1.91,1.914-4.452,2.969-7.153,2.969S11.678,25.04,9.766,23.126z"/>
+<path  fill="currentColor" display="none" d="M25.38,34.848c-0.066,0-0.136-0.009-0.206-0.024l-10.498-2.561l-10.61,2.561
+	c-0.069,0.016-0.139,0.024-0.205,0.024c-0.191,0-0.38-0.064-0.532-0.184C3.12,34.5,3,34.252,3,33.986V8.635
+	c0-0.397,0.27-0.741,0.657-0.836l10.76-2.623l0.407,0.003l10.504,2.558l10.607-2.561c0.065-0.016,0.135-0.023,0.203-0.023
+	c0.195,0,0.38,0.063,0.533,0.183C36.881,5.499,37,5.746,37,6.012v25.352c0,0.397-0.27,0.741-0.656,0.837l-10.759,2.622
+	C25.516,34.839,25.446,34.848,25.38,34.848L25.38,34.848z M15.481,30.688l9.039,2.203V9.311l-9.039-2.203V30.688z M26.24,9.311
+	v23.58l9.039-2.202V7.108L26.24,9.311z M4.721,9.311v23.58l9.039-2.202V7.108L4.721,9.311z"/>
+</svg>
+<style>
+  .icon-location{
+    width:32px
+  }
+</style>
+       </div>  
+      <div class="my-0 my-md-4 col-6 text-end"> 
+        
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              <a href="https://www.facebook.com/au.mgmotor/" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/Facebook_100x.png?v=1742541698" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://www.instagram.com/mg_motor_aus/" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/Instagram_100x.png?v=1742541607" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://www.tiktok.com/@mg_motor_aus" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/svgviewer-output_10_100x.svg?v=1742541998" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://au.linkedin.com/company/mgmotoraustralia" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/LinkedIn_100x.png?v=1742541567" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+            
+              <a href="https://www.youtube.com/channel/UCYGNfV4OW_m_Cg0U-p3__Gw" target="_blank" style="text-decoration: none;">
+                <img src="//mgmotor.com.au/cdn/shop/files/Youtube_100x.png?v=1742541791" alt="Social Icon" class="img-fluid me-3">
+              </a>
+            
+          
+        </div>
+   </div>
+    <div class="row">
+       
+        
+          <div class="footer_link_menus">
+            <button class="mobile-footer-accordion">VEHICLES</button>
+            <div class="panel"> 
+            
+              <div class="mb-3">  
+              <a href="/collections/explore-all-vehicles?filter.p.tag=Hatchback+%26+Sedan">Hatches</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/collections/explore-all-vehicles?filter.p.tag=Hatchback+%26+Sedan">Sedans</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/collections/explore-all-vehicles?&filter.p.tag=SUV">SUVs</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/cyberster">Performance</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/collections/explore-all-vehicles">View All Models</a> <br>
+              </div>
+                
+              </div>
+          </div>
+
+        
+      
+        
+          <div class="footer_link_menus">
+            <button class="mobile-footer-accordion">EXPLORE</button>
+            <div class="panel"> 
+            
+              <div class="mb-3">  
+              <a href="/pages/hybrid">MG Hybrid Range</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/electric">Electric</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/petrol">Petrol & Diesel</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/ismart">iSmart Technology</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/collections/explore-all-vehicles">Configure Your MG</a> <br>
+              </div>
+                
+              </div>
+          </div>
+
+        
+      
+        
+          <div class="footer_link_menus">
+            <button class="mobile-footer-accordion">BUYING</button>
+            <div class="panel"> 
+            
+              <div class="mb-3">  
+              <a href="/collections/offer">Latest Offers</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/find-a-dealer">Dealer Locator</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/warranty">MG Warranty</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/book-a-test-drive">Book a Test Drive</a> <br>
+              </div>
+                
+              </div>
+          </div>
+
+        
+      
+        
+          <div class="footer_link_menus">
+            <button class="mobile-footer-accordion">OWNERS</button>
+            <div class="panel"> 
+            
+              <div class="mb-3">  
+              <a href="/pages/servicing">Book a Service</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/roadside-assist">Roadside Assist</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/change-of-ownership">Change Of Ownership</a> <br>
+              </div>
+                
+              </div>
+          </div>
+
+        
+      
+        
+          <div class="footer_link_menus">
+            <button class="mobile-footer-accordion">ABOUT</button>
+            <div class="panel"> 
+            
+              <div class="mb-3">  
+              <a href="/pages/faq">FAQs</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/contact_us">Contact Us</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/whistleblower">Whistleblower Statement</a> <br>
+              </div>
+                
+              <div class="mb-3">  
+              <a href="/pages/modern-slavery">Modern Slavery Statement</a> <br>
+              </div>
+                
+              </div>
+          </div>
+
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    </div>
+    <div class="row" style="border-top:1px solid #fff;">
+      <div class="caption-footer-copyright">
+         <div class="term_use_privacy my-5">
+          <a href="/pages/terms-of-use">Terms of Use</a>
+          <a href="/pages/privacy-policy">Privacy Policy</a>
+           <a href=""></a>
+         <a href="">Cookies Setting</a>
+        </div>
+      <p><span>&copy; 2026</span> MG Motor Australia. All rights reserved</p>
+      
+
+    </div>
+    </div>
+    
+  </div>
+</div>
+<script>
+  $( document ).ready(function(){
+       if(localStorage.getItem('statePopupShown') != null && $(".custom_location_selecor_mg #state-dropdown").length > 0)
+        {
+          $(".custom_location_selecor_mg #state-dropdown").val(localStorage.getItem('selectedstate'));
+        }
+  });
+
+  
+</script>
+<script>
+var acc = document.getElementsByClassName("mobile-footer-accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("mobile-footer-active");
+    var panel = this.nextElementSibling;
+    if (panel.style.maxHeight) {
+      panel.style.maxHeight = null;
+    } else {
+      panel.style.maxHeight = panel.scrollHeight + "px";
+    } 
+  });
+}
+</script>
+<style>
+.mobile-footer-accordion {
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  border-top:1px solid #fff!important;
+  padding: 18px 0px 9px 0px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.mobile-footer-active, .mobile-footer-accordion:hover {
+  background-color: #000;
+}
+.custom-icon-location-footer svg{
+fill:#fff;
+color:#fff;}
+.mobile-footer-accordion:after {
+      content: '\002B';
+    color: #fff;
+    font-weight: bold;
+    float: right;
+    margin-left: 5px;
+    border: 1px solid grey;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.mobile-footer-active:after {
+  content: "\2212";
+}
+
+.mobile-footer-accordion .panel {
+  padding: 0px;
+  margin-bottom:9px;
+  color:#fff;
+  background-color: transparent;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+
+
+
+</style>
+
+<style> #shopify-section-sections--16087410180171__footer .page-about-us sticky-header.header-wrapper.color-scheme-4.gradient.header-wrapper--border-bottom {background-color: black !important;} </style></div>
+<!-- END sections: footer-group -->
+
+    <ul hidden>
+      <li id="a11y-refresh-page-message">Choosing a selection results in a full page refresh.</li>
+      <li id="a11y-new-window-message">Opens in a new window.</li>
+    </ul>
+
+    <script>
+      window.shopUrl = 'https://mgmotor.com.au';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        cart_url: '/cart',
+        predictive_search_url: '/search/suggest',
+      };
+
+      window.cartStrings = {
+        error: `There was an error while updating your cart. Please try again.`,
+        quantityError: `You can only add [quantity] of this item to your cart.`,
+      };
+
+      window.variantStrings = {
+        addToCart: `Add to cart`,
+        soldOut: `Sold out`,
+        unavailable: `Unavailable`,
+        unavailable_with_option: `[value] - Unavailable`,
+      };
+
+      window.quickOrderListStrings = {
+        itemsAdded: `[quantity] items added`,
+        itemAdded: `[quantity] item added`,
+        itemsRemoved: `[quantity] items removed`,
+        itemRemoved: `[quantity] item removed`,
+        viewCart: `View cart`,
+        each: `[money]/ea`,
+        min_error: `This item has a minimum of [min]`,
+        max_error: `This item has a maximum of [max]`,
+        step_error: `You can only add this item in increments of [step]`,
+      };
+
+      window.accessibilityStrings = {
+        imageAvailable: `Image [index] is now available in gallery view`,
+        shareSuccess: `Link copied to clipboard`,
+        pauseSlideshow: `Pause slideshow`,
+        playSlideshow: `Play slideshow`,
+        recipientFormExpanded: `Gift card recipient form expanded`,
+        recipientFormCollapsed: `Gift card recipient form collapsed`,
+        countrySelectorSearchCount: `[count] countries/regions found`,
+      };
+    </script><script src="//mgmotor.com.au/cdn/shop/t/13/assets/predictive-search.js?v=162273246065392412141740470109" defer="defer"></script><script src="//mgmotor.com.au/cdn/shop/t/13/assets/leftbar_indicators.js?v=90062391295173228241740470109" defer="defer"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      function handleButtonClick(activeBtnId, activeContentClass) {
+        const sections = ['interiormg3', 'desginmg3', 'technologymg3', 'performancemg3'];
+        const buttons = ['interiorBtn', 'designBtn', 'techBtn', 'performBtn'];
+
+        sections.forEach((section) => (document.querySelector(`.${section}`).style.display = 'none'));
+        buttons.forEach((button) => document.getElementById(button).classList.remove('active'));
+
+        document.querySelector(`.${activeContentClass}`).style.display = 'block';
+        document.getElementById(activeBtnId).classList.add('active');
+      }
+
+      document.getElementById('interiorBtn').addEventListener('click', function () {
+        handleButtonClick('interiorBtn', 'interiormg3');
+      });
+
+      document.getElementById('designBtn').addEventListener('click', function () {
+        handleButtonClick('designBtn', 'desginmg3');
+      });
+
+      document.getElementById('techBtn').addEventListener('click', function () {
+        handleButtonClick('techBtn', 'technologymg3');
+      });
+
+      document.getElementById('performBtn').addEventListener('click', function () {
+        handleButtonClick('performBtn', 'performancemg3');
+      });
+
+      function showCar(carId) {
+        document.querySelectorAll('.car-image').forEach(function (car) {
+          car.style.display = 'none';
+        });
+
+        document.getElementById(carId).style.display = 'block';
+      }
+    </script>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    >
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    >
+    <style>
+                                body {
+                                overflow-x: hidden;
+                                }
+                                         .mg3_wrapper {
+                                          display: flex;
+                                          justify-content: space-between;
+                                          margin-top: 25px;
+                                        }
+                                        .swiper-pagination-bullet{
+                                          display: none !important;
+                                        }
+                        .ct-width {
+                      max-width: 800px;
+                      margin: auto;
+                  }
+                  .footersticky h3 a {
+                color: #fff;
+                text-decoration: none;
+            }
+                                        .mg3_heading h3 {
+                                          font-size: 64px;
+                                          font-weight: 500;
+                                        }
+                                        .mg3_heading .Hybrid {
+                                          font-size: 18px;
+                                          font-weight: 700;
+                                          color: black;
+                                        }
+                                        .mg3_heading p {
+                                          font-size: 18px;
+                                          font-weight: 700;
+                                        }
+                                        .interior ul li {
+                                          font-size: 18px;
+                                          font-weight: 400;
+                                        }
+                                        .interior h4 {
+                                            font-size: 32px;
+                                            font-weight: 500;
+                                            color: gray;
+                                            /* color: white; */
+                                            padding: 10px;
+                                            /* border-left: 4px solid gray; */
+                                        }
+                                      .mg3active_menu .active{
+                                        color: white !important;
+                                        border-left: 4px solid gray !important;
+                                      }
+                                        .interior p {
+                                          font-size: 19px;
+                                          font-weight: 300;
+                                          color: #fff;
+                                          padding: 10px;
+                                        }
+                                        .interiorright .interior_heading {
+                                            font-size: 64px;
+                                            font-weight: 500;
+                                            color: white;
+                                        }
+                                        .interiorright .grab {
+                                          font-size: 54px;
+                                          font-weight: 200;
+                                          color: white;
+                                          margin-top: -24px;
+                                        }
+                                        .interiorright .desc1 {
+                                          font-size: 18px;
+                                          font-weight: 700;
+                                          color: white;
+                                        }
+                                        .interiorright .desc2 {
+                                          font-size: 18px;
+                                          font-weight: 400;
+                                          color: white;
+                                        }
+
+                                        .swiper-slide{
+                                          font-size: 18px;
+                                          font-weight: 700;
+                                          color: black;
+                                        }
+                                        .swiper-button-prev, .swiper-rtl .swiper-button-next{
+                                          display: none !important;
+                                        }
+                                        .swiper-button-next, .swiper-rtl .swiper-button-prev{
+                                          display: none !important;
+                                        }
+
+                                        .carousel-control-next-icon {
+                                    background-color: #D9D9D9     ;
+                                    border-radius: 50%;
+                                    padding: 20px;
+                                    border: 3px solid white;
+                                }
+
+                                .performance h3{
+                                  font-size: 40px;
+                                  font-weight: 700;
+                                  text-transform: uppercase;
+                                }
+                                .performance p{
+                                  font-size: 20px;
+                                  font-weight: 400;
+                                }
+                                .test_drive{
+                                  border: 1px solid black;
+                                  padding: 16px 40px 16px 40px;
+                                  background-color: transparent;
+                                  border-radius: 64px;
+                                  font-size:16px;
+                                  cursor: pointer;
+                                  font-weight: 600;
+                                  color: #000;
+                        text-decoration: none;
+                                }
+                          .button__ {
+                              margin-bottom: 10px;
+                            /* display: flex; */
+                          }
+                                .faq-question {
+                                            cursor: pointer;
+                                        }
+                                        .faq-question:before {
+                                            content: '+';
+                                            display: inline-block;
+                                            margin-right: 10px;
+                                            font-size: 20px;
+                                        }
+                                        .faq-question.collapsed:before {
+                                            content: '+';
+                                            font-size: 34px;
+                                        }
+                                        .faq-question:not(.collapsed):before {
+                                            content: '-';
+                                            font-size: 34px;
+                                        }
+                                .mg_pilot h4{
+                                font-size: 14px;
+                                  font-weight: 300;
+                                  color: white;
+                                }
+                                .mg_pilot h2{
+                                font-size: 40px;
+                                  font-weight: 400;
+                                  color: white;
+                                }
+                                .mg_pilot p{
+                                font-size: 24px;
+                                  font-weight: 400;
+                                  color: white;
+                                }
+                                .mg_pilot ul li{
+                                font-size: 24px;
+                                  font-weight: 400;
+                                  color: white;
+                                }
+                                button.btn.btn-link.faq-question{
+                                  color: white;
+                                  font-size: 32px;
+                                  font-weight: 400;
+                                  border-bottom: 2px solid gray;
+                                    text-decoration: none;
+                                    width: 100%;
+                                    text-align: left;
+                                }
+                                #faqAccordion .card{
+                                  background-color: black;
+                                }
+                                .collapse .card-body{
+                                  color: white;
+                                  font-size: 18px;
+                                }
+
+                                .final_details p{
+                                  font-size: 14px;
+                                  font-weight: 300;
+                                  color: white;
+                                }
+                                .final_details h3{
+                                  font-size: 40px;
+                                  font-weight: 400;
+                                  color: white;
+                                }
+                                .footersticky h3{
+                                  color: white;
+                                  font-weight: 700;
+                                  font-size: 14px;
+                                  text-transform: uppercase;
+                                }
+
+                                #carouselExampleIndicators1 .carousel-indicators{
+                                  justify-content: right !important;
+                                  flex-direction: column;
+                                }
+
+                                 #carouselExampleIndicators1 .carousel-indicators [data-bs-target] {
+                                   transform: rotate(90deg);
+                                   margin-bottom: 30px;
+                                 }
+
+
+                                @media (min-width: 992px) {
+                                  .footersticky {
+                                    position: fixed;
+                                    bottom: 0;
+                                    width: 100%;
+                                    z-index: 1000;
+                                  }
+                                }
+                                @media (max-width: 768px){
+                                .mg3slider{
+                                  width: 100%;
+                                  overflow: hidden;
+                                }
+                                   .mg3slidingimage{
+        margin-top: 0px;
+      }
+                                .mg3_heading h3{
+                                  padding-left: 0px !important;
+                                }
+                                .mg3slider{
+                                  margin-left: 0px !important;
+                                }
+                                .swiper-slide{
+                                          font-size: 18px;
+                                          font-weight: 700;
+                                          color: black;
+                                          width: 22%;
+                                        }
+                                        .interior .swiper-slide{
+                                          color: gray;
+                                        }
+                                }
+
+                                      .mg3switches{
+                                    background: rgb(79 75 75 / 72%);
+                                    display: flex;
+                                    flex-direction: column;
+                                    padding: 15px 20px 15px 20px;
+                                    border-radius: 72px;
+                                        margin-right: 20px;
+                                      }
+                                      .mg3switches img{
+                                        cursor: pointer;
+                                      }
+            .interiormg3{
+              display:none;
+            }
+            .interiormg3.showthis{
+              display:block !important;
+            }
+            .interior .showthis h1 {
+          color: #fff;
+          font-size: 50px;
+          font-family: inherit;
+          font-weight: 500;
+          margin:0;
+      }
+      .interior .showthis h4 {
+          color: #fff;
+          font-size: 50px;
+          font-family: inherit;
+          font-weight: 300;
+          margin:0;
+      }
+    </style>
+
+    <!-- ✅ Fixed: Set display to none so JS controls visibility -->
+    <div
+      id="state-popup-overlay"
+      style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999;"
+    >
+      <div style="background: white; padding: 20px; max-width: 450px; margin: 100px auto; border-radius: 8px; text-align: center;">
+        <h3 class="custom-state-poppup-headieng">Confirm Location</h3>
+        <p class="custom-state-poppup-descp-state">
+          Set your location to help us provide more accurate pricing. New vehicle prices may vary depending on location
+          due to a range of factors, including state-specific taxes, levies and regulations.
+        </p>
+        <p style="font-size:12px;margin:2rem 0rem 0.5rem 0rem;text-align:left;">Registration State / Territory</p>
+        <select
+          id="state-selector"
+          style="border-radius: 4px;background: #f4f4f4;padding: 10px;width: 100%;border: none;"
+        >
+          <option value="">-- Select State --</option>
+          <option value="NSW">New South Wales</option>
+          <option value="VIC">Victoria</option>
+          <option value="QLD">Queensland</option>
+          <option value="WA">Western Australia</option>
+          <option value="SA">South Australia</option>
+          <option value="TAS">Tasmania</option>
+          <option value="ACT">Australian Capital Territory</option>
+          <option value="NT">Northern Territory</option>
+        </select>
+        <br>
+        <br>
+        <button
+          id="save-state-btn"
+          style="padding: 8px 16px;border-radius:4px;background: #ce2c25;color: #fff;border-radius: 4px;border: none;width: 100%;"
+        >
+          Continue
+        </button>
+      </div>
+    </div>
+    <style>
+            #state-selector:focus-visible{
+              outline: none;
+          outline-offset: 0;
+          box-shadow: none;
+            }
+            .custom-state-poppup-headieng{
+                 font-size: 20px;
+          font-weight: 600;
+          text-align: left;
+            }
+            .custom-state-poppup-descp-state{
+            font-size: 14px;
+          text-align: left;
+            }
+
+      #draggable{
+      display:block !important;
+      }
+    </style>
+    <script>
+
+
+ 
+
+
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const dropdowns = document.querySelectorAll('#state-dropdown'); // ✅ changed (support multiple)
+    const popup = document.getElementById('state-popup-overlay');
+    const saveBtn = document.getElementById('save-state-btn');
+    const selector = document.getElementById('state-selector');
+    const mobilePopupTrigger = document.getElementById('select-state-mobile-popup');
+
+    const savedState = localStorage.getItem('selectedState');
+
+    /* =====================================
+       🔹 ADDED CODE (PRICE VISIBILITY LOGIC)
+       ===================================== */
+
+    if (window.location.pathname.startsWith('/collections/offer')) {
+        if (!savedState) {
+            document.body.classList.add('no-state-selected');
+        } else {
+            document.body.classList.remove('no-state-selected');
+        }
+    }
+
+    /* =====================================
+       🔹 END OF ADDED CODE
+       ===================================== */
+
+    // Show popup only once automatically if no state is saved
+    if (!savedState && popup) {
+        popup.style.display = 'block';
+    }
+
+    // Preselect saved state
+    if (savedState) {
+        dropdowns.forEach(function(dropdown) {
+            dropdown.value = savedState;
+        });
+        if (selector) selector.value = savedState;
+    }
+
+    // Store state when changed from dropdown
+    dropdowns.forEach(function(dropdown) {
+        dropdown.addEventListener('change', function () {
+            localStorage.setItem('selectedState', dropdown.value);
+        });
+    });
+
+    // Reload logic (same as yours)
+    dropdowns.forEach(function(dropdown) {
+        dropdown.addEventListener('change', function () {
+
+            const selectedState = dropdown.value;
+            const currentPage = window.location.pathname;
+
+            localStorage.setItem('selectedState', selectedState);
+
+            if (currentPage === '/pages/find-a-dealer') {
+                location.reload();
+            }
+
+            if (currentPage.startsWith('/products/')) {
+                location.reload();
+            }
+
+            if (currentPage.startsWith('/collections/offer')) {
+                location.reload();
+            }
+
+            if (currentPage.startsWith('/collections/finance')) {
+                location.reload();
+            }
+        });
+    });
+
+    // Save selected state from popup
+    if (saveBtn && selector) {
+        saveBtn.addEventListener('click', function () {
+            const selectedState = selector.value;
+
+            if (!selectedState) {
+                alert("Please select a state");
+                return;
+            }
+
+            localStorage.setItem('selectedState', selectedState);
+
+            dropdowns.forEach(function(dropdown) {
+                dropdown.value = selectedState;
+            });
+
+            if (popup) popup.style.display = 'none';
+
+            location.reload(); // Reload to apply state
+        });
+    }
+
+    // Mobile trigger: always show popup
+    if (mobilePopupTrigger && popup) {
+        mobilePopupTrigger.addEventListener('click', function () {
+            popup.style.display = 'block';
+        });
+    }
+});
+
+
+
+
+
+      /* ----------------------------
+   Cookie Detection
+----------------------------- */
+      
+
+
+
+    </script>
+  </body>
+</html>
